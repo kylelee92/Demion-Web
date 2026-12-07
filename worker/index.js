@@ -116,22 +116,23 @@ const PAGES = {
       ogDesc: '一天内即可看到第一版设计。网页与移动端，从设计到开发。',
     },
   },
+  // 사례를 추가하면 desc를 sites/demion/i18n.js의 사례 페이지 설명과 같게 고친다 (검색 결과에는 이쪽이 쓰인다)
   '/works': {
     en: {
       title: 'Work · demion',
-      desc: 'Websites designed and built by demion: an artist site, a consulting firm and a manufacturer, shown on web and mobile.',
+      desc: 'Websites designed and built by demion: an artist site, a consulting firm, a manufacturer, an IT marketing firm and a commerce company, shown on web and mobile.',
       ogTitle: 'Work · demion',
       ogDesc: 'Websites designed and built by demion.',
     },
     ja: {
       title: '制作事例｜demion',
-      desc: 'demionがデザイン・開発したホームページの事例です。作家サイト、コンサルティング会社、製造企業のサイトをウェブとモバイルでご覧ください。',
+      desc: 'demionがデザイン・開発したホームページの事例です。作家サイト、コンサルティング会社、製造企業、ITマーケティング会社、コマース企業のサイトをウェブとモバイルでご覧ください。',
       ogTitle: '制作事例｜demion',
       ogDesc: 'demionがデザイン・開発したホームページの事例です。',
     },
     zh: {
       title: '项目案例｜demion',
-      desc: 'demion 设计并开发的网站案例，包括艺术家网站、咨询公司和制造企业的官网，可在网页和移动端画面中查看。',
+      desc: 'demion 设计并开发的网站案例，包括艺术家网站、咨询公司、制造企业、IT 营销公司和电商公司的官网，可在网页和移动端画面中查看。',
       ogTitle: '项目案例｜demion',
       ogDesc: 'demion 设计并开发的网站案例。',
     },
