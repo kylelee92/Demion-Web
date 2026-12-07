@@ -99,7 +99,9 @@ h1 .v{color:var(--violet-2)}
 /* marquee */
 .marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:26px 0}
 .track{display:flex;gap:64px;width:max-content;animation:mq 42s linear infinite}
-.track span{font-family:"Clash Display";font-size:30px;font-weight:500;white-space:nowrap;color:rgba(255,255,255,.28)}
+.track span{display:flex;align-items:center;font-family:"Clash Display";font-size:30px;font-weight:500;white-space:nowrap;color:rgba(255,255,255,.28)}
+.track span img{width:46px;height:46px;border-radius:50%;object-fit:cover;margin-right:14px;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
+.track span b{margin-right:.28em}
 .track span b{color:var(--ink);font-weight:600}
 .track span em{font-style:normal;color:var(--violet-2);margin:0 14px}
 @keyframes mq{to{transform:translateX(-50%)}}
@@ -182,17 +184,20 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;display:flex;justify
 .r3 .core{animation-delay:-3s}
 @keyframes bob{from{transform:translateY(-6px)}to{transform:translateY(8px)}}
 .views.tick{color:#fff}
-/* stock chip */
-.chip.c2 .in{min-width:260px;flex-direction:column;align-items:stretch;gap:10px}
-.stock-top{display:flex;justify-content:space-between;align-items:center;gap:16px}
-.stock{height:6px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}
-.stock i{display:block;height:100%;width:100%;border-radius:9px;background:linear-gradient(90deg,var(--violet),var(--violet-2));transform-origin:0 50%;transition:transform .2s linear}
-.chip .left{font-family:"Clash Display";font-size:13px;color:var(--mute)}
-.chip .sold{transform:scale(.4);opacity:0;transition:transform .7s cubic-bezier(.16,1,.3,1),opacity .3s var(--ease)}
-.chip.done .sold{transform:none;opacity:1}
-.chip.done .stock i{background:var(--lime)}
-.chip.c2{transition:transform .7s cubic-bezier(.16,1,.3,1)}
-.chip.c2.done{transform:rotate(-2deg) scale(1.04)}
+/* crew chip: 파트너 얼굴이 한 자리씩 돌아가며 바뀐다 */
+.chip.c2 .in{min-width:270px;flex-direction:column;align-items:stretch;gap:10px}
+.crew{display:flex;justify-content:space-between;align-items:center;gap:18px}
+.crew .n small{font-family:Pretendard,sans-serif;font-size:14px;font-weight:600;margin-left:2px;color:var(--mute)}
+.faces{display:flex}
+.faces span{position:relative;width:38px;height:38px;border-radius:50%;overflow:hidden;margin-left:-10px;box-shadow:0 0 0 2px #141220;background:#1d1a2c;transform:scale(.6);opacity:0;transition:transform .7s cubic-bezier(.16,1,.3,1),opacity .4s var(--ease)}
+.faces span:first-child{margin-left:0}
+.faces.on span{transform:none;opacity:1}
+.faces img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s var(--ease)}
+.faces img.out{opacity:0}
+.crew-now{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mute)}
+.crew-now .dot{width:6px;height:6px;border-radius:50%;background:var(--lime);flex:none}
+#crewName{transition:opacity .35s var(--ease)}
+#crewName.out{opacity:0}
 .chip.c1 .arrow{animation:nudge 2.4s var(--ease) infinite}
 @keyframes nudge{0%,60%,100%{transform:none}30%{transform:translate(3px,-3px)}}
 /* scroll spread (scroll-driven, transform-compatible via translate/scale) */
@@ -287,7 +292,7 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;display:flex;justify
   .chip.c1 .in{padding:10px 14px;gap:10px}
   .chip.c1 .n{font-size:17px}
   .chip.c2{bottom:-4px;left:0;right:0;margin:0 auto;width:max-content}
-  .chip.c2 .in{min-width:280px}
+  .chip.c2 .in{min-width:250px}
   .step h3{margin-top:36px}
   .stats{gap:8px 16px}
   .stat{padding:28px 0 0}
@@ -335,17 +340,18 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;display:flex;justify
       <div class="shell r3 rv d3"><div class="core"><img src="assets/reel3.jpg" alt=""><div class="meta"><div class="views">368.6만</div><small>조회수 · 릴스</small></div></div></div>
       <div class="shell r1 rv d1" id="reel"><div class="core"><div class="prog"><i></i></div><img src="assets/reel1.jpg" alt="뷰티 디바이스 릴스"><span class="play"><i></i>REELS</span><div class="meta"><div class="views" id="views">567.6만</div><small>조회수 · 뷰티 디바이스 릴스</small></div></div></div>
       <div class="chip c1 rv d4"><div class="in"><span class="arrow"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span><div><div class="k">View → Purchase</div><div class="n">구매 페이지로</div></div></div></div>
-      <div class="chip c2 rv d4" id="stockChip"><div class="in">
-        <div class="stock-top"><div><div class="k">공동구매 판매율</div><div class="n" id="stockN">100%</div></div><span class="sold">SOLD OUT</span></div>
-        <div class="stock"><i id="stockBar"></i></div>
+      <div class="chip c2 rv d4" id="crewChip"><div class="in">
+        <div class="k">함께하는 셀럽 · 인플루언서</div>
+        <div class="crew"><div class="faces" id="crewFaces"></div><div class="n"><span id="crewN">24</span><small>명</small></div></div>
+        <div class="crew-now"><span class="dot"></span><span id="crewName">GD × SOMOS</span></div>
       </div></div>
     </div>
   </div>
 </header>
 
 <div class="marq" aria-hidden="true"><div class="track">
-  <span><b>GD</b> × SOMOS<em>/</em></span><span><b>윤남노 셰프</b> × 복담주<em>/</em></span><span><b>박나래</b> × 하피볼<em>/</em></span><span><b>안성재 셰프</b> × 하이볼<em>/</em></span><span><b>권은비</b> × 스파알<em>/</em></span><span><b>추성훈</b> × 아키<em>/</em></span><span><b>ITZY 채령</b> × 웰247<em>/</em></span><span><b>최현석 셰프</b> × 로네펠트<em>/</em></span>
-  <span><b>GD</b> × SOMOS<em>/</em></span><span><b>윤남노 셰프</b> × 복담주<em>/</em></span><span><b>박나래</b> × 하피볼<em>/</em></span><span><b>안성재 셰프</b> × 하이볼<em>/</em></span><span><b>권은비</b> × 스파알<em>/</em></span><span><b>추성훈</b> × 아키<em>/</em></span><span><b>ITZY 채령</b> × 웰247<em>/</em></span><span><b>최현석 셰프</b> × 로네펠트<em>/</em></span>
+  <span><img src="assets/p/01.jpg" alt="" loading="lazy"><b>GD</b> × SOMOS<em>/</em></span><span><img src="assets/p/04.jpg" alt="" loading="lazy"><b>윤남노 셰프</b> × 복담주<em>/</em></span><span><img src="assets/p/08.jpg" alt="" loading="lazy"><b>박나래</b> × 하피볼<em>/</em></span><span><img src="assets/p/05.jpg" alt="" loading="lazy"><b>안성재 셰프</b> × 하이볼<em>/</em></span><span><img src="assets/p/07.jpg" alt="" loading="lazy"><b>권은비</b> × 스파알<em>/</em></span><span><img src="assets/p/02.jpg" alt="" loading="lazy"><b>추성훈</b> × 아키<em>/</em></span><span><img src="assets/p/09.jpg" alt="" loading="lazy"><b>ITZY 채령</b> × 웰247<em>/</em></span><span><img src="assets/p/06.jpg" alt="" loading="lazy"><b>최현석 셰프</b> × 로네펠트<em>/</em></span>
+  <span><img src="assets/p/01.jpg" alt="" loading="lazy"><b>GD</b> × SOMOS<em>/</em></span><span><img src="assets/p/04.jpg" alt="" loading="lazy"><b>윤남노 셰프</b> × 복담주<em>/</em></span><span><img src="assets/p/08.jpg" alt="" loading="lazy"><b>박나래</b> × 하피볼<em>/</em></span><span><img src="assets/p/05.jpg" alt="" loading="lazy"><b>안성재 셰프</b> × 하이볼<em>/</em></span><span><img src="assets/p/07.jpg" alt="" loading="lazy"><b>권은비</b> × 스파알<em>/</em></span><span><img src="assets/p/02.jpg" alt="" loading="lazy"><b>추성훈</b> × 아키<em>/</em></span><span><img src="assets/p/09.jpg" alt="" loading="lazy"><b>ITZY 채령</b> × 웰247<em>/</em></span><span><img src="assets/p/06.jpg" alt="" loading="lazy"><b>최현석 셰프</b> × 로네펠트<em>/</em></span>
 </div></div>
 
 <section class="s" id="business">
@@ -440,25 +446,45 @@ const STATIC=location.search.includes('static');
 const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(STATIC){document.documentElement.classList.add('static');document.querySelectorAll('.rv').forEach(e=>e.classList.add('on'))}
 
-/* hero loop: 조회수 카운트업 → 판매율 100% → SOLD OUT */
+/* hero loop: 릴스 조회수 카운트업 */
 (function(){
-  if(STATIC||REDUCED){document.getElementById("stockChip").classList.add("done");return}
-  const reel=document.getElementById('reel'),views=document.getElementById('views'),
-        chip=document.getElementById('stockChip'),bar=document.getElementById('stockBar'),num=document.getElementById('stockN');
+  const views=document.getElementById('views');
+  if(STATIC||REDUCED) return;
+  const reel=document.getElementById('reel');
   const LOOP=6000,COUNT=2600,TARGET=567.6;
   reel.style.setProperty('--loop',LOOP+'ms');
   const ease=t=>1-Math.pow(1-t,4);
   function cycle(){
-    chip.classList.remove('done');reel.classList.remove('playing');void reel.offsetWidth;reel.classList.add('playing');
+    reel.classList.remove('playing');void reel.offsetWidth;reel.classList.add('playing');
     const t0=performance.now();
     (function f(now){
-      const t=Math.min(1,(now-t0)/COUNT),e=ease(t);
-      views.textContent=(TARGET*e).toFixed(1)+'만';
-      bar.style.transform=`scaleX(${e})`;num.textContent=Math.round(e*100)+'%';
-      if(t<1) requestAnimationFrame(f); else chip.classList.add('done');
+      const t=Math.min(1,(now-t0)/COUNT);
+      views.textContent=(TARGET*ease(t)).toFixed(1)+'만';
+      if(t<1) requestAnimationFrame(f);
     })(t0);
   }
   setTimeout(()=>{cycle();setInterval(cycle,LOOP)},900);
+})();
+
+/* crew chip: 파트너 24명 얼굴이 다섯 자리에서 한 자리씩 차례로 바뀐다 */
+(function(){
+  const box=document.getElementById('crewFaces'),name=document.getElementById('crewName'),SLOTS=5;
+  const label=i=>P[i][2]?`${P[i][0]} × ${P[i][2]}`:P[i][0];
+  const src=i=>`assets/p/${String(i+1).padStart(2,'0')}.jpg`;
+  box.innerHTML=Array.from({length:SLOTS},(_,i)=>`<span style="transition-delay:${i*90}ms"><img src="${src(i)}" alt=""></span>`).join('');
+  name.textContent=label(0);
+  const show=()=>box.classList.add('on');
+  if(STATIC||REDUCED){show();return}
+  setTimeout(show,700);
+  let next=SLOTS,slot=0,shown=0;
+  setInterval(()=>{
+    const cell=box.children[slot],old=cell.querySelector('img'),img=new Image();
+    img.src=src(next);img.alt='';img.className='out';
+    img.onload=()=>{cell.appendChild(img);requestAnimationFrame(()=>{img.classList.remove('out');old.classList.add('out');setTimeout(()=>old.remove(),700)})};
+    name.classList.add('out');
+    const i=next;setTimeout(()=>{name.textContent=label(i);name.classList.remove('out')},350);
+    slot=(slot+1)%SLOTS;next=(next+1)%P.length;
+  },2200);
 })();
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
