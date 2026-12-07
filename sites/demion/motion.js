@@ -72,6 +72,8 @@
   gsap.set(more, { autoAlpha: 0 });
   const lines = $$('h1 .ln', intro);
   const first = slides[0];
+  /* 첫 슬라이드의 배경색 (styles.css의 .motion 첫 슬라이드 투명 규칙과 짝) */
+  const FIRST_BG = 'rgb(91 59 245 / 1)';
   /* 첫 작품은 화면 아래에 머리만 내밀고 있다 */
   gsap.set($('.frame', first), { y: () => innerHeight / 2 + $('.frame', first).offsetHeight * .31 - 56, scale: .62 });
   gsap.set($('.slide-cap', first), { autoAlpha: 0 });
@@ -86,7 +88,7 @@
     .to(lines[1], { xPercent: 10, autoAlpha: 0, duration: .8 }, 0)
     .to($('.intro-side', intro), { y: -60, autoAlpha: 0, duration: .5 }, 0)
     .to($('.frame', first), { y: 0, scale: 1, duration: 1, ease: 'power2.out' }, 0)
-    .to(first, { backgroundColor: 'rgb(212 208 198 / 1)', duration: .7 }, .3)
+    .to(first, { backgroundColor: FIRST_BG, duration: .7 }, .3)
     .to([$('.slide-cap', first), $('.slide-num', first)], { autoAlpha: 1, duration: .3 }, .75)
     .to($('.slide-name', first), { autoAlpha: .16, duration: .4 }, .7)
     .set($('.reel', stage), { pointerEvents: 'auto' }, .5)
@@ -202,7 +204,7 @@
     const under = document.elementsFromPoint(innerWidth / 2, 28).find(el => !el.closest('[data-site]') && el.closest('[data-head]'));
     const next = under ? under.closest('[data-head]').dataset.head : 'light';
     /* 첫 슬라이드는 처음에 어둡고 틀이 커지며 밝아진다 */
-    const first = under && under.closest('.slide-jhw') && stageTl.time() < .7;
+    const first = under && under.closest('[data-slide]') === slides[0] && stageTl.time() < .7;
     site.dataset.tone = first ? 'light' : next;
     /* 마지막 장면은 일반 스크롤이라 글자가 헤더 아래로 지나간다 */
     site.classList.toggle('is-solid', !!(under && under.closest('[data-finale], .foot')));
