@@ -126,6 +126,20 @@
         "sites/musubi"
       ],
       "port": 5509
+    },
+    {
+      "name": "site-styledaddy-concept",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5510",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "sites/styledaddy-concept"
+      ],
+      "port": 5510
     }
   ]
 }

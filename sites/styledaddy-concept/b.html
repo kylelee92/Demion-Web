@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STYLE DADDY — 시안 B · Editorial</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+:root{
+  --paper:#F5F1EA; --paper-2:#ECE6DC; --ink:#16131F; --mute:#5F596A; --line:rgba(22,19,31,.12);
+  --violet:#4F33E8; --ease:cubic-bezier(.32,.72,0,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Pretendard Variable",Pretendard,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden;letter-spacing:-.01em}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.serif{font-family:"Instrument Serif","Pretendard Variable",serif;font-weight:400;letter-spacing:-.01em}
+.wrap{max-width:1360px;margin:0 auto;padding:0 44px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.06;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* nav */
+.nav{position:fixed;top:22px;left:44px;right:44px;z-index:30;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+.nav>*{pointer-events:auto}
+.logo{font-weight:800;font-size:15px;letter-spacing:.16em;padding:12px 20px;border-radius:99px;background:rgba(245,241,234,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line)}
+.logo span{color:var(--violet)}
+.menu{display:flex;gap:2px;padding:5px;border-radius:99px;background:rgba(22,19,31,.88);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.menu a{font-size:13px;color:rgba(255,255,255,.66);padding:9px 16px;border-radius:99px;transition:color .5s var(--ease),background .5s var(--ease)}
+.menu a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.menu a.on{background:#fff;color:var(--ink);font-weight:600}
+
+.btn{display:inline-flex;align-items:center;gap:16px;padding:7px 7px 7px 26px;border-radius:99px;font-size:14px;font-weight:600;transition:transform .6s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn .ic{width:40px;height:40px;border-radius:99px;display:grid;place-items:center;transition:transform .6s var(--ease)}
+.btn:hover .ic{transform:translate(3px,-2px) scale(1.06)}
+.btn-d{background:var(--ink);color:var(--paper)}.btn-d .ic{background:var(--violet);color:#fff}
+.btn-l{background:transparent;border:1px solid var(--line)}.btn-l .ic{background:rgba(22,19,31,.07)}
+svg.ar{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.4}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--mute);border:1px solid var(--line);padding:6px 12px;border-radius:99px}
+.eyebrow i{width:5px;height:5px;border-radius:9px;background:var(--violet)}
+
+/* hero */
+.hero{min-height:100dvh;padding:150px 0 70px;display:flex;flex-direction:column}
+.hg{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;flex:1;align-items:end}
+.kicker{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:56px;font-size:12px;color:var(--mute);letter-spacing:.04em}
+.kicker b{color:var(--ink);font-weight:600}
+.big-en{font-size:clamp(70px,9.4vw,150px);line-height:.86;letter-spacing:-.035em}
+.big-en em{color:var(--violet)}
+h1{font-size:clamp(26px,2.4vw,36px);line-height:1.35;letter-spacing:-.035em;font-weight:700;margin:42px 0 20px;word-break:keep-all}
+.lead{font-size:15.5px;line-height:1.8;color:var(--mute);max-width:470px;word-break:keep-all}
+.cta{display:flex;gap:10px;margin-top:34px;flex-wrap:wrap}
+
+/* staggered portrait pills */
+.pills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:end;height:100%;min-height:560px}
+.pill{position:relative}
+.pill .sh{padding:5px;border-radius:999px;background:rgba(22,19,31,.04);border:1px solid var(--line)}
+.pill .co{border-radius:999px;overflow:hidden;box-shadow:inset 0 1px 1px rgba(255,255,255,.5)}
+.pill img{transition:transform 1.4s var(--ease);filter:saturate(.92)}
+.pill:hover img{transform:scale(1.05)}
+.pill:nth-child(1) .co{height:430px}.pill:nth-child(2) .co{height:520px}.pill:nth-child(3) .co{height:380px}.pill:nth-child(4) .co{height:470px}
+.pill:nth-child(1){margin-bottom:80px}.pill:nth-child(3){margin-bottom:130px}
+.pill .tag{margin-top:14px;padding-left:10px}
+.pill .tag small{font-size:11px;letter-spacing:.18em;color:var(--mute);text-transform:uppercase}
+.pill .tag p{font-size:22px;line-height:1.1;margin-top:4px;font-weight:500}
+.badge{position:absolute;top:22px;right:-10px;z-index:2;background:var(--ink);color:var(--paper);font-size:11px;font-weight:700;letter-spacing:.16em;padding:8px 12px;border-radius:99px;transform:rotate(6deg)}
+
+/* section */
+section.s{padding:160px 0}
+.st{display:grid;grid-template-columns:320px 1fr;gap:56px;margin-bottom:80px}
+.st h2{font-size:clamp(40px,4.4vw,72px);line-height:1;letter-spacing:-.03em}
+.st h2 .ko{display:block;font-family:"Pretendard Variable";font-size:.42em;font-weight:700;letter-spacing:-.035em;margin-top:22px;line-height:1.4}
+.st aside{padding-top:8px}
+.st aside p{color:var(--mute);font-size:14px;line-height:1.75;margin-top:20px;word-break:keep-all}
+
+/* business index */
+.biz{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:110px 1.1fr 1.4fr 220px;gap:40px;align-items:center;padding:44px 0;border-bottom:1px solid var(--line);transition:background .7s var(--ease),padding .7s var(--ease)}
+.row:hover{background:var(--paper-2)}
+.row .no{font-size:64px;line-height:1;color:var(--violet)}
+.row h3{font-size:30px;letter-spacing:-.04em;font-weight:700}
+.row h3 small{display:block;font-family:"Instrument Serif","Pretendard Variable";font-style:italic;font-weight:400;font-size:20px;color:var(--mute);letter-spacing:0;margin-top:6px}
+.row p{font-size:15px;line-height:1.75;color:var(--mute);word-break:keep-all}
+.thumb{padding:5px;border-radius:26px;border:1px solid var(--line);background:rgba(255,255,255,.4)}
+.thumb .co{height:140px;border-radius:21px;overflow:hidden}
+
+/* cases ledger */
+.ledger{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.feat{grid-row:span 3;padding:6px;border-radius:40px;background:rgba(22,19,31,.04);border:1px solid var(--line)}
+.feat .co{position:relative;height:100%;min-height:640px;border-radius:34px;overflow:hidden}
+.feat .co::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(12,10,18,.94) 60%,#0C0A12 76%)}
+.feat .cap{position:absolute;left:40px;right:40px;bottom:36px;z-index:2;color:#fff}
+.feat .cap small{font-size:11px;letter-spacing:.2em;opacity:.7}
+.feat .cap h3{font-size:64px;line-height:.95;margin-top:14px}
+.feat .cap p{margin-top:16px;font-size:15px;opacity:.8}
+.item{display:grid;grid-template-columns:150px 1fr;gap:26px;padding:6px;border-radius:32px;background:#FBF9F5;border:1px solid var(--line);transition:transform .7s var(--ease)}
+.item:hover{transform:translateY(-4px)}
+.item .co{border-radius:26px;overflow:hidden;height:190px}
+.item .tx{padding:22px 22px 22px 0;display:flex;flex-direction:column}
+.item small{font-size:11px;letter-spacing:.16em;color:var(--mute);text-transform:uppercase}
+.item .n{font-size:46px;line-height:1;margin-top:auto;letter-spacing:-.02em}
+.item .n b{font-family:"Pretendard Variable";font-size:.42em;font-weight:700;margin-left:4px;letter-spacing:-.03em}
+.item p{font-size:13.5px;color:var(--mute);margin-top:8px}
+
+/* partners names */
+.names{font-size:clamp(34px,4.4vw,70px);line-height:1.18;letter-spacing:-.02em}
+.names span{transition:color .5s var(--ease);white-space:nowrap}
+.names span:hover{color:var(--violet)}
+.names i{font-style:italic;color:var(--mute);font-size:.5em;margin:0 .35em;vertical-align:middle}
+
+/* contact */
+.contact{padding:6px;border-radius:48px;background:rgba(22,19,31,.05);border:1px solid var(--line)}
+.contact .co{border-radius:42px;background:var(--ink);color:var(--paper);padding:100px 80px;display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:end;box-shadow:inset 0 1px 1px rgba(255,255,255,.12)}
+.contact h2{font-size:clamp(52px,6vw,100px);line-height:.92;letter-spacing:-.03em}
+.contact h2 em{color:#9A86FF}
+.contact p{color:rgba(245,241,234,.6);margin-top:26px;font-size:15px;line-height:1.7}
+.doors{display:flex;flex-direction:column;gap:10px}
+.door{display:flex;justify-content:space-between;align-items:center;padding:24px 10px 24px 28px;border-radius:99px;border:1px solid rgba(255,255,255,.16);transition:background .6s var(--ease)}
+.door:hover{background:rgba(255,255,255,.07)}
+.door small{display:block;font-size:11px;letter-spacing:.2em;opacity:.55}
+.door b{font-size:20px;letter-spacing:-.02em}
+.door .ic{width:48px;height:48px;border-radius:99px;background:var(--paper);color:var(--ink);display:grid;place-items:center;transition:transform .6s var(--ease)}
+.door:hover .ic{transform:translate(3px,-2px) scale(1.06)}
+footer{display:flex;justify-content:space-between;padding:36px 0 54px;font-size:13px;color:var(--mute)}
+
+.rv{opacity:0;transform:translateY(56px);filter:blur(10px);transition:opacity 1s var(--ease),transform 1.15s var(--ease),filter 1s var(--ease)}
+.rv.on{opacity:1;transform:none;filter:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+
+.static .hero{min-height:900px!important}.static .rv{transition:none!important}.static .track{animation:none}
+@media (max-width:900px){
+  .wrap{padding:0 18px}.nav{left:16px;right:16px}.menu a:not(.on){display:none}
+  .hg,.st,.ledger,.contact .co{grid-template-columns:1fr}
+  .pills{grid-template-columns:1fr 1fr;min-height:0}
+  .pill:nth-child(n){margin-bottom:0}.pill:nth-child(n) .co{height:300px}
+  .row{grid-template-columns:1fr;gap:16px}
+  .item{grid-template-columns:110px 1fr}
+  .feat .co{min-height:460px}.feat .cap h3{font-size:44px}
+  section.s{padding:90px 0}.contact .co{padding:56px 26px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="logo" href="#">STYLE D<span>A</span>DDY</a>
+  <div class="menu"><a class="on" href="#">Home</a><a href="#biz">Business</a><a href="#cases">Cases</a><a href="#partners">Partners</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <div class="wrap" style="width:100%">
+    <div class="kicker rv"><span><b>Influencer Media Commerce Group</b> — Seoul</span><span>Since 2008 · Vol. 2026</span></div>
+    <div class="hg">
+      <div>
+        <div class="big-en serif rv d1">Content,<br><em>then</em> Commerce.</div>
+        <h1 class="rv d2">인플루언서 콘텐츠를<br>실제 구매로 연결합니다.</h1>
+        <p class="lead rv d3">스타일대디는 인플루언서의 채널에 맞는 상품을 찾고, 릴스 기획부터 판매 운영, 공동 브랜드 론칭까지 함께하는 인플루언서 미디어 커머스 전문 그룹입니다.</p>
+        <div class="cta rv d4">
+          <a class="btn btn-d" href="#contact">브랜드 입점 문의<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+          <a class="btn btn-l" href="#contact">인플루언서 협업<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        </div>
+      </div>
+      <div class="pills">
+        <figure class="pill rv d1"><div class="sh"><div class="co"><img src="assets/eunbi.jpg" alt="권은비" style="object-position:30% 50%"></div></div><figcaption class="tag"><small>권은비 × 스파알</small><p class="serif">25만 대</p></figcaption></figure>
+        <figure class="pill rv d2"><span class="badge">SOLD OUT</span><div class="sh"><div class="co"><img src="assets/gd.jpg" alt="GD"></div></div><figcaption class="tag"><small>GD × SOMOS</small><p class="serif">1차 완판</p></figcaption></figure>
+        <figure class="pill rv d3"><div class="sh"><div class="co"><img src="assets/chaeryeong.jpg" alt="ITZY 채령"></div></div><figcaption class="tag"><small>채령 × 웰247</small><p class="serif">Campaign</p></figcaption></figure>
+        <figure class="pill rv d4"><div class="sh"><div class="co"><img src="assets/narae.jpg" alt="박나래" style="object-position:50% 25%"></div></div><figcaption class="tag"><small>박나래 × 하피볼</small><p class="serif">500만 캔</p></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="s" id="biz">
+  <div class="wrap">
+    <div class="st">
+      <aside><span class="eyebrow rv"><i></i>What we do</span><p class="rv d1">릴스에서 확인한 반응이 공동구매로, 판매 데이터가 공동 브랜드로 이어집니다.</p></aside>
+      <h2 class="serif rv d1">Three steps,<br><em>one</em> flow.<span class="ko">콘텐츠에서 판매로, 판매에서 브랜드로.</span></h2>
+    </div>
+    <div class="biz">
+      <div class="row rv"><span class="no serif">01</span><h3>릴스 미디어 커머스<small>Reels Media Commerce</small></h3><p>인플루언서의 기존 콘텐츠와 팔로워 반응을 살펴 채널에 맞는 상품과 릴스 콘셉트를 기획합니다. 영상 한 편에 제품 소개와 구매 동선을 담습니다.</p><div class="thumb"><div class="co"><img src="assets/planning.jpg" alt=""></div></div></div>
+      <div class="row rv"><span class="no serif">02</span><h3>공동구매 · 기획전<small>Group Buy &amp; Showcase</small></h3><p>상품과 인플루언서를 매칭하고, 판매 구성과 일정, 콘텐츠 방향을 함께 정해 공동구매와 기획전을 운영합니다.</p><div class="thumb"><div class="co"><img src="assets/bora.jpg" alt=""></div></div></div>
+      <div class="row rv"><span class="no serif">03</span><h3>공동 브랜드 론칭<small>Co-Brand Launch</small></h3><p>판매 과정에서 확인한 고객 반응을 바탕으로 셀럽·인플루언서와 제품 콘셉트, 패키지, 가격을 기획하고 출시와 판매를 함께 진행합니다.</p><div class="thumb"><div class="co"><img src="assets/cobrand.jpg" alt=""></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="cases" style="padding-top:20px">
+  <div class="wrap">
+    <div class="st">
+      <aside><span class="eyebrow rv"><i></i>Selected Cases</span><p class="rv d1">셀럽·셰프·크리에이터와 함께 만든 판매 기록.</p></aside>
+      <h2 class="serif rv d1">Numbers,<br><em>not</em> noise.<span class="ko">숫자로 증명한 협업</span></h2>
+    </div>
+    <div class="ledger">
+      <article class="feat rv"><div class="co"><img src="assets/bokdamju.jpg" alt="복담주"><div class="cap"><small>윤남노 셰프 × 복담주</small><h3 class="serif">한 달 매출<br>30억 원</h3><p>세븐일레븐 전통주 출시 7일 만에 1위 · SNS 누적 1,500만 뷰</p></div></div></article>
+      <article class="item rv d1"><div class="co"><img src="assets/somos.jpg" alt=""></div><div class="tx"><small>GD × SOMOS</small><div class="n serif">Sold out<b>1차 판매분</b></div><p>프리미엄 숙성 데킬라 시그니처 보틀</p></div></article>
+      <article class="item rv d2"><div class="co"><img src="assets/ahn.jpg" alt="" style="object-position:50% 15%"></div><div class="tx"><small>안성재 셰프 × 하이볼</small><div class="n serif">100만<b>캔</b></div><p>2개월 판매 · GS25 단독 출시</p></div></article>
+      <article class="item rv d3"><div class="co"><img src="assets/choi.jpg" alt="" style="object-position:50% 15%"></div><div class="tx"><small>최현석 셰프 × 로네펠트</small><div class="n serif">800만+<b>조회</b></div><p>2개월 콘텐츠 · GS25 앱 실시간 1~2위</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="partners" style="padding-top:20px">
+  <div class="wrap">
+    <span class="eyebrow rv"><i></i>Partner Celeb &amp; Influencer</span>
+    <p class="names serif rv d1" style="margin-top:40px">
+      <span>GD</span><i>×</i><span>추성훈</span><i>×</i><span>야노시호</span><i>×</i><span>윤남노</span><i>×</i><span>안성재</span><i>×</i><span>최현석</span><i>×</i><span>권은비</span><i>×</i><span>박나래</span><i>×</i><span>ITZY 채령</span><i>×</i><span>임보라</span><i>×</i><span>구현호</span><i>×</i><span>엘쌤</span><i>×</i><span>연스커플</span><i>×</i><span>아옳이</span><i>×</i><span style="color:var(--mute)">and more</span>
+    </p>
+  </div>
+</section>
+
+<section class="s" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact rv"><div class="co">
+      <div><h2 class="serif">Let's make<br>the <em>next</em> sold out.</h2><p>다음 품절 사례, 스타일대디와 함께 만들어 보세요.</p></div>
+      <div class="doors">
+        <a class="door" href="#"><div><small>FOR BRANDS</small><b>브랜드 입점 문의</b></div><span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <a class="door" href="#"><div><small>FOR CREATORS</small><b>인플루언서 협업 문의</b></div><span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+      </div>
+    </div></div>
+    <footer><span>© STYLE DADDY Inc.</span><span>contact@style-daddy.com · 서울 마포구 동막로3길 45</span></footer>
+  </div>
+</section>
+
+<script>
+if(location.search.includes('static')){document.documentElement.classList.add('static');document.querySelectorAll('.rv').forEach(e=>e.classList.add('on'))}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
