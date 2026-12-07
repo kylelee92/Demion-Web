@@ -66,6 +66,7 @@
     ['STYLE DADDY', 'STYLE DADDY', 'STYLE DADDY', 'STYLE DADDY'],
     ['인플루언서 커머스 회사 홈페이지', 'Influencer commerce company website', 'インフルエンサーコマース企業のホームページ', '网红电商公司官网'],
     ['STYLE DADDY 홈페이지 크게 보기', 'View the STYLE DADDY website', 'STYLE DADDYのホームページを拡大表示', '放大查看 STYLE DADDY 官网'],
+    ['STYLE DADDY 홈페이지 화면', 'STYLE DADDY website screen', 'STYLE DADDYのホームページの画面', 'STYLE DADDY 官网画面'],
     ['STYLE DADDY 홈페이지 첫 화면', 'STYLE DADDY website, first screen', 'STYLE DADDYのホームページのトップ画面', 'STYLE DADDY 官网首页'],
 
     /* 장면: 하루 */
