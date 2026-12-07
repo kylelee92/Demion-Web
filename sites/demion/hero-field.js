@@ -261,7 +261,9 @@
       vec3 col = vec3(.93, .91, .87);
       if (vTone > .965) col = vec3(1., .36, .16);
       else if (vTone > .86) col = vec3(.36, .47, 1.);
-      gl_FragColor = vec4(col * vAlpha * (1. - r * 2.), 0.);
+      /* 알파를 0으로 두면 Safari(WebKit)는 그 픽셀을 투명으로 보고 지운다. 가장 밝은 채널 값을 알파로 주어 색이 알파를 넘지 않게 한다 */
+      vec3 c = col * vAlpha * (1. - r * 2.);
+      gl_FragColor = vec4(c, max(c.r, max(c.g, c.b)));
     }`;
 
   const compile = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
