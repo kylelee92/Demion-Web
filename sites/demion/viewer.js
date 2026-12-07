@@ -56,8 +56,8 @@
   </div>`;
 
   SHOTS.sd = `<div class="scr shot">
-    <img class="shot-d" src="/img/work-sd-d.jpg" width="1280" height="5902" alt="" loading="lazy">
-    <img class="shot-m" src="/img/work-sd-m.jpg" width="390" height="9447" alt="" loading="lazy">
+    <img class="shot-d" src="/img/work-sd-d.jpg?v=2" width="1280" height="5903" alt="" loading="lazy">
+    <img class="shot-m" src="/img/work-sd-m.jpg?v=2" width="390" height="9448" alt="" loading="lazy">
   </div>`;
 
   const ro = new ResizeObserver(entries => entries.forEach(e => fit(e.target)));
