@@ -14,13 +14,14 @@
   /* 전체 화면 캡처 높이 (데스크톱 1280 폭, 모바일 390@2x) */
   const MUSUBI_H = { ko: [7175, 17470], en: [7057, 17900], ja: [7052, 17654], zh: [7022, 17100] }[ML];
 
-  /* 사례 순서: 0 조희욱(실제 작업), 1 GW컨설팅(자체 콘셉트, 배포됨), 2 Precision Works(자체 콘셉트, 미배포), 3 MUSUBI(자체 콘셉트, 배포됨), 4 STYLE DADDY(실제 작업) */
+  /* 사례 순서: 0 조희욱(실제 작업), 1 GW컨설팅(자체 콘셉트, 배포됨), 2 Precision Works(자체 콘셉트, 미배포), 3 MUSUBI(자체 콘셉트, 배포됨), 4 STYLE DADDY(실제 작업), 5 경진건설(실제 작업) */
   const WORKS = [
     { id: 'jhw', name: '조희욱', type: '조각가 작가 사이트', url: 'https://jhw.demion.co' },
     { id: 'gw', name: 'GW컨설팅', type: '창업 컨설팅 홈페이지', url: 'https://gw.demion.co', concept: true },
     { id: 'precision', name: 'Precision Works', type: '정밀 가공 기업 홈페이지' },
     { id: 'musubi', name: 'MUSUBI', type: 'IT 마케팅 회사 홈페이지 · 4개 언어', url: MUSUBI_URL, concept: true },
     { id: 'sd', name: 'STYLE DADDY', type: '인플루언서 커머스 회사 홈페이지', url: 'https://sd.demion.co' },
+    { id: 'kj', name: '경진건설', type: '해양 수중공사 건설사 홈페이지', url: 'https://test.demion.co' },
   ];
 
   /* 개발 사례 카드의 MUSUBI 캡처·링크를 지금 언어로 바꾼다 (HTML에는 한국어판이 적혀 있다) */
@@ -58,6 +59,12 @@
   SHOTS.sd = `<div class="scr shot">
     <img class="shot-d" src="/img/work-sd-d.jpg?v=2" width="1280" height="5903" alt="" loading="lazy">
     <img class="shot-m" src="/img/work-sd-m.jpg?v=2" width="390" height="9448" alt="" loading="lazy">
+  </div>`;
+
+  /* 경진건설은 스크롤로 영상이 넘어가는 첫 구간을 장면 4개로 이어 붙였다 */
+  SHOTS.kj = `<div class="scr shot">
+    <img class="shot-d" src="/img/work-kj-d.jpg" width="1280" height="8878" alt="" loading="lazy">
+    <img class="shot-m" src="/img/work-kj-m.jpg" width="390" height="10137" alt="" loading="lazy">
   </div>`;
 
   const ro = new ResizeObserver(entries => entries.forEach(e => fit(e.target)));
