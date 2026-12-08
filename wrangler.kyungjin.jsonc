@@ -1,0 +1,17 @@
+// Cloudflare Workers 배포 설정 — 경진건설 홈페이지 시안 (test.demion.co)
+// 소스: sites/kyungjin-marine (TanStack Start SSR, Higgsfield 사이트 저장소를 클론한 것)
+// 빌드: cd sites/kyungjin-marine/app && bun --bun run build   (Node 20에서는 bun 런타임으로 빌드)
+// 배포: npx wrangler@3 deploy -c wrangler.kyungjin.jsonc   (git과 연결되지 않은 수동 배포)
+// 시안 단계라 robots noindex 지정.
+{
+  "name": "kyungjin-web",
+  "main": "sites/kyungjin-marine/app/dist/server/server.js",
+  "compatibility_date": "2025-05-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./sites/kyungjin-marine/app/dist/client"
+  },
+  "routes": [
+    { "pattern": "test.demion.co", "custom_domain": true }
+  ]
+}
