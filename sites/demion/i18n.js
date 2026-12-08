@@ -12,7 +12,7 @@
     ['하루 만에 첫 디자인을 확인하세요. 웹과 모바일, 디자인부터 개발까지 맡는 홈페이지 디자인 스튜디오 demion.', 'See your first design in one day. demion is a website studio handling web and mobile, from design through development.', '1日で最初のデザインをご確認いただけます。Webとモバイル、デザインから開発まで手がけるホームページデザインスタジオ、demion。', '一天内即可看到第一版设计。demion 是一家网站设计工作室，承接网页与移动端，从设计到开发。'],
     ['demion이 디자인하고 개발한 홈페이지 사례입니다.', 'Websites designed and built by demion.', 'demionがデザイン・開発したホームページの事例です。', 'demion 设计并开发的网站案例。'],
     ['홈페이지 디자인·개발 사례 · demion', 'Work · demion', '制作事例｜demion', '项目案例｜demion'],
-    ['demion이 디자인하고 개발한 홈페이지 사례입니다. 작가 사이트, 컨설팅 회사, 제조 기업, IT 마케팅 회사, 커머스 회사 홈페이지를 웹과 모바일 화면으로 확인하세요.', 'Websites designed and built by demion: an artist site, a consulting firm, a manufacturer, an IT marketing firm and a commerce company, shown on web and mobile.', 'demionがデザイン・開発したホームページの事例です。作家サイト、コンサルティング会社、製造企業、ITマーケティング会社、コマース企業のサイトをウェブとモバイルでご覧ください。', 'demion 设计并开发的网站案例，包括艺术家网站、咨询公司、制造企业、IT 营销公司和电商公司的官网，可在网页和移动端画面中查看。'],
+    ['demion이 디자인하고 개발한 홈페이지 사례입니다. 작가 사이트, 컨설팅 회사, 제조 기업, IT 마케팅 회사, 커머스 회사, 해양 건설사 홈페이지를 웹과 모바일 화면으로 확인하세요.', 'Websites designed and built by demion: an artist site, a consulting firm, a manufacturer, an IT marketing firm, a commerce company and a marine construction company, shown on web and mobile.', 'demionがデザイン・開発したホームページの事例です。作家サイト、コンサルティング会社、製造企業、ITマーケティング会社、コマース企業、海洋建設会社のサイトをウェブとモバイルでご覧ください。', 'demion 设计并开发的网站案例，包括艺术家网站、咨询公司、制造企业、IT 营销公司、电商公司和海洋建筑公司的官网，可在网页和移动端画面中查看。'],
     ['demion — 먼저 보고, 결정하는 홈페이지 디자인', 'demion — See it first, then decide. Website design', 'demion — 見てから決める、ホームページデザイン', 'demion — 先看后定的网站设计'],
     ['본문 바로가기', 'Skip to content', '本文へ移動', '跳到正文'],
     ['demion 처음으로', 'demion home', 'demion トップへ', 'demion 首页'],
@@ -68,6 +68,10 @@
     ['STYLE DADDY 홈페이지 크게 보기', 'View the STYLE DADDY website', 'STYLE DADDYのホームページを拡大表示', '放大查看 STYLE DADDY 官网'],
     ['STYLE DADDY 홈페이지 화면', 'STYLE DADDY website screen', 'STYLE DADDYのホームページの画面', 'STYLE DADDY 官网画面'],
     ['STYLE DADDY 홈페이지 첫 화면', 'STYLE DADDY website, first screen', 'STYLE DADDYのホームページのトップ画面', 'STYLE DADDY 官网首页'],
+    ['경진건설', 'Kyungjin Construction', '京進建設', '京进建设'],
+    ['해양 수중공사 건설사 홈페이지', 'Marine and underwater construction company website', '海洋・水中工事の建設会社のホームページ', '海洋水下工程建筑公司官网'],
+    ['경진건설 홈페이지 크게 보기', 'View the Kyungjin Construction website', '京進建設のホームページを拡大表示', '放大查看京进建设官网'],
+    ['경진건설 홈페이지 첫 화면', 'Kyungjin Construction website, first screen', '京進建設のホームページのトップ画面', '京进建设官网首页'],
 
     /* 장면: 하루 */
     ['이 정도 디자인을,', 'A design like this,', 'このデザインを、', '这样的设计，'],
