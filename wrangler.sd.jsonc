@@ -5,10 +5,16 @@
 // - 시안 단계라 index.html에 noindex 지정. 정식 오픈 때 robots 메타를 빼야 한다.
 {
   "name": "sd-web",
+  "main": "worker/sd-inquiry.js",
   "compatibility_date": "2026-10-01",
   "assets": {
     "directory": "./sites/styledaddy-concept"
   },
+  "vars": { "INQUIRY_TO": "contact@style-daddy.com" },
+  // 받는 주소는 Cloudflare Email Routing에서 인증된 주소여야 보내진다 (인증 전에는 폼이 메일 주소 안내로 대신한다)
+  "send_email": [
+    { "name": "INQUIRY_MAIL", "destination_address": "contact@style-daddy.com" }
+  ],
   "routes": [
     { "pattern": "sd.demion.co", "custom_domain": true }
   ]
