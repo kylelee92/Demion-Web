@@ -77,10 +77,13 @@ export default {
     if (!env.INQUIRY_MAIL || !env.INQUIRY_TO) return json({ error: 'not_configured' }, 503);
 
     const site = url.host;
+    // 영어·일본어·중국어 페이지에서 온 문의는 제목과 본문에 언어를 붙인다 (선택지 값도 그 언어로 온다)
+    const LANG = { en: 'English', ja: '日本語', zh: '中文' }[d.get('lang')] || '';
+    const tag = LANG ? ` · ${LANG}` : '';
     const from = env.INQUIRY_FROM || 'inquiry@demion.co';
     const line = s => s.replace(/[\r\n]+/g, ' ');
     const body = [
-      `[${form.title}] ${site}`,
+      `[${form.title}] ${site}${tag}`,
       '',
       ...form.fields.map(([k, label]) => k === 'message' ? '' : `${label}: ${f[k] || '-'}`).filter(Boolean),
       '',
@@ -98,7 +101,7 @@ export default {
       `From: ${word('스타일대디 홈페이지 문의')} <${from}>`,
       `To: <${env.INQUIRY_TO}>`,
       ...(f.email ? [`Reply-To: ${word(line(f.name))} <${f.email}>`] : []),
-      `Subject: ${word(`[${form.title}] ${line(form.who(f))} · ${line(f.name)}`)}`,
+      `Subject: ${word(`[${form.title}${tag}] ${line(form.who(f))} · ${line(f.name)}`)}`,
       `Message-ID: <${crypto.randomUUID()}@demion.co>`,
       `Date: ${new Date().toUTCString()}`,
       'MIME-Version: 1.0',
