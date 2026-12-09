@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STYLE DADDY | 网红媒体电商</title>
+<meta name="description" content="STYLE DADDY 是一家网红媒体电商集团，为每位网红找到契合其频道的商品，从 Reels 策划、销售运营到联名品牌上市全程同行。">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="STYLE DADDY | 让网红内容转化为真实购买">
+<meta property="og:description" content="从 Reels 策划、销售运营到联名品牌上市全程同行的网红媒体电商集团。">
+<meta property="og:image" content="https://sd.demion.co/assets/og.jpg">
+<meta property="og:url" content="https://sd.demion.co/zh/">
+<link rel="alternate" hreflang="ko" href="https://sd.demion.co/">
+<link rel="alternate" hreflang="en" href="https://sd.demion.co/en/">
+<link rel="alternate" hreflang="ja" href="https://sd.demion.co/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://sd.demion.co/zh/">
+<link rel="alternate" hreflang="x-default" href="https://sd.demion.co/">
+<meta name="theme-color" content="#07070C">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&display=swap">
+<style>
+:root{
+  --bg:#07070C; --ink:#F4F2FF; --mute:rgba(244,242,255,.56); --line:rgba(255,255,255,.08);
+  --violet:#5B3BF5; --violet-2:#8C74FF; --lime:#D7FF3A;
+  --ease:cubic-bezier(.32,.72,0,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{font-family:"Pretendard Variable",Pretendard,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden;letter-spacing:-.01em}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.en{font-family:"Clash Display",sans-serif;letter-spacing:-.02em}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+
+/* grain */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* nav island */
+.nav{position:fixed;top:22px;left:50%;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:6px;
+  padding:6px 6px 6px 22px;border-radius:999px;background:rgba(18,16,30,.62);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+  border:1px solid rgba(255,255,255,.09);box-shadow:0 20px 60px -20px rgba(0,0,0,.6)}
+.logo{font-family:"Clash Display";font-weight:600;font-size:15px;letter-spacing:.06em;margin-right:22px;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.logo i{width:8px;height:8px;border-radius:2px;background:var(--violet);transform:rotate(45deg)}
+.nav a.l{font-size:13px;color:var(--mute);padding:9px 14px;border-radius:999px;transition:color .5s var(--ease),background .5s var(--ease)}
+.nav a.l:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+.burger{display:none}
+
+/* language switch */
+.langs{display:flex;gap:2px;margin:0 6px 0 2px;padding:3px;border-radius:999px;background:rgba(255,255,255,.05)}
+.langs a{font-size:11px;font-weight:600;letter-spacing:.05em;color:var(--mute);padding:6px 8px;border-radius:999px;transition:color .5s var(--ease),background .5s var(--ease)}
+.langs a:hover{color:var(--ink)}
+.langs a[aria-current]{color:#0B0A14;background:var(--ink)}
+@media (max-width:900px){.langs{margin-left:auto}.langs a{padding:6px 7px}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:14px;padding:7px 7px 7px 24px;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap;
+  transition:transform .6s var(--ease),background .6s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn .ic{width:38px;height:38px;border-radius:999px;display:grid;place-items:center;transition:transform .6s var(--ease)}
+.btn:hover .ic{transform:translate(3px,-2px) scale(1.06)}
+.btn-p{background:var(--ink);color:#0B0A14}
+.btn-p .ic{background:var(--violet);color:#fff}
+.btn-g{background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink)}
+.btn-g .ic{background:rgba(255,255,255,.1)}
+.nav .btn{padding:5px 5px 5px 18px;font-size:13px}
+.nav .btn .ic{width:30px;height:30px}
+svg.ar{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.4}
+
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:6px 12px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;
+  border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);color:var(--mute)}
+.eyebrow b{width:6px;height:6px;border-radius:9px;background:var(--lime)}
+
+/* HERO */
+.hero{position:relative;min-height:100dvh;padding:170px 0 90px;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none}
+.orb.o1{width:760px;height:760px;right:-160px;top:-120px;background:radial-gradient(circle,rgba(91,59,245,.55),transparent 65%)}
+.orb.o2{width:520px;height:520px;left:-200px;bottom:-200px;background:radial-gradient(circle,rgba(140,116,255,.22),transparent 65%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+h1{font-size:clamp(40px,4.7vw,74px);line-height:1.1;font-weight:700;letter-spacing:-.045em;margin:28px 0 30px;word-break:keep-all}
+h1 .v{color:var(--violet-2)}
+.lead{font-size:17px;line-height:1.75;color:var(--mute);max-width:520px;word-break:keep-all}
+.cta{display:flex;gap:10px;margin-top:40px;flex-wrap:wrap}
+
+/* reel cascade */
+.stage{position:relative;height:620px}
+.shell{position:absolute;padding:6px;border-radius:34px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);box-shadow:0 40px 90px -30px rgba(0,0,0,.8)}
+.core{position:relative;border-radius:28px;overflow:hidden;width:100%;height:100%;box-shadow:inset 0 1px 1px rgba(255,255,255,.15)}
+.core::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(5,5,10,.85))}
+.r1{width:258px;height:458px;left:50%;top:40px;transform:translateX(-50%);z-index:3}
+.r2{width:214px;height:380px;left:2%;top:120px;transform:rotate(-6deg);z-index:2;opacity:.85}
+.r3{width:214px;height:380px;right:0;top:100px;transform:rotate(5deg);z-index:2;opacity:.85}
+.meta{position:absolute;left:18px;right:18px;bottom:16px;z-index:2;font-size:12px}
+.meta .views{font-family:"Clash Display";font-size:26px;font-weight:600;letter-spacing:-.02em}
+.meta small{display:block;color:var(--mute);margin-top:2px}
+.play{position:absolute;top:16px;left:16px;z-index:2;display:flex;align-items:center;gap:6px;font-size:11px;padding:5px 10px 5px 6px;border-radius:99px;background:rgba(0,0,0,.45);backdrop-filter:blur(8px)}
+.play i{width:16px;height:16px;border-radius:99px;background:#fff;display:grid;place-items:center}
+.play i::after{content:"";border-left:5px solid #000;border-top:3.5px solid transparent;border-bottom:3.5px solid transparent;margin-left:1px}
+/* conversion chip */
+.chip{position:absolute;z-index:5;padding:5px;border-radius:22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.chip .in{border-radius:17px;padding:14px 18px;background:rgba(20,18,32,.92);box-shadow:inset 0 1px 1px rgba(255,255,255,.12);display:flex;align-items:center;gap:14px}
+.chip.c1{right:-6px;top:20px;transition:background .5s var(--ease)}
+a.chip.c1:hover{background:rgba(255,255,255,.12)}
+.chip.c2{left:-10px;bottom:46px}
+.chip .k{font-size:11px;color:var(--mute)}
+.chip .n{font-family:"Clash Display";font-size:22px;font-weight:600}
+.chip .sold{background:var(--lime);color:#0B0A14;font-weight:700;font-size:11px;letter-spacing:.12em;padding:6px 10px;border-radius:99px}
+.chip .arrow{width:34px;height:34px;border-radius:99px;background:var(--violet);display:grid;place-items:center}
+
+/* marquee */
+.marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:26px 0}
+.track{display:flex;gap:64px;width:max-content;animation:mq 42s linear infinite}
+.track span{display:flex;align-items:center;font-family:"Clash Display";font-size:30px;font-weight:500;white-space:nowrap;color:rgba(255,255,255,.28)}
+.track span img{width:46px;height:46px;border-radius:50%;object-fit:cover;margin-right:14px;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
+.track span b{margin-right:.28em}
+.track span b{color:var(--ink);font-weight:600}
+.track span em{font-style:normal;color:var(--violet-2);margin:0 14px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* SECTION */
+section.s{padding:150px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:70px}
+h2{font-size:clamp(34px,3.6vw,56px);line-height:1.14;letter-spacing:-.04em;font-weight:700;margin-top:22px;word-break:keep-all}
+.sh p{max-width:380px;color:var(--mute);line-height:1.7;font-size:15px;word-break:keep-all}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
+.step{padding:6px;border-radius:32px;background:rgba(255,255,255,.035);border:1px solid var(--line)}
+.step .in{border-radius:26px;background:linear-gradient(180deg,#121020,#0B0A13);box-shadow:inset 0 1px 1px rgba(255,255,255,.08);padding:34px 30px 30px;height:100%;display:flex;flex-direction:column}
+.step .no{font-family:"Clash Display";font-size:13px;color:var(--violet-2);letter-spacing:.1em}
+.step h3{font-size:25px;letter-spacing:-.03em;margin:70px 0 14px;font-weight:700}
+.step p{color:var(--mute);font-size:14.5px;line-height:1.7;word-break:keep-all}
+.step .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:28px}
+.step .tags span{font-size:12px;padding:6px 11px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
+.step.hl .in{background:linear-gradient(160deg,#3D25D6,#1B1250 70%)}
+.step.hl p,.step.hl .tags span{color:rgba(255,255,255,.75)}
+.step.hl .no{color:var(--lime)}
+.flow .link{position:absolute;top:50px;height:1px;left:16%;right:16%;background:linear-gradient(90deg,transparent,var(--violet-2),transparent);opacity:.5;z-index:-1}
+
+/* cases bento */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:200px;gap:16px}
+.case{padding:6px;border-radius:32px;background:rgba(255,255,255,.035);border:1px solid var(--line)}
+.case .in{position:relative;height:100%;border-radius:26px;overflow:hidden;box-shadow:inset 0 1px 1px rgba(255,255,255,.1)}
+.case img{transition:transform 1.2s var(--ease)}
+.case:hover img{transform:scale(1.04)}
+.case .in::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,7,12,0) 30%,rgba(7,7,12,.92))}
+.case .cap{position:absolute;left:26px;right:26px;bottom:24px;z-index:2}
+.case .who{font-size:12px;letter-spacing:.14em;color:rgba(255,255,255,.65);text-transform:uppercase}
+.case .big{font-size:34px;font-weight:700;letter-spacing:-.04em;margin-top:8px;line-height:1.1}
+.case .sub{font-size:13px;color:var(--mute);margin-top:8px}
+.case.k1{grid-column:span 7;grid-row:span 2}
+.case.k1 .big{font-size:52px}
+.case.k2{grid-column:span 5;grid-row:span 2}
+.case.k3,.case.k4,.case.k5{grid-column:span 4;grid-row:span 1.5}
+.case.k3,.case.k4,.case.k5{grid-row:span 2}
+.lime{color:var(--lime)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:110px}
+.stat{padding:40px 28px 0 0}
+.stat .n{font-family:"Clash Display";font-size:58px;font-weight:600;letter-spacing:-.03em}
+.stat .n sup{font-size:22px;color:var(--violet-2);margin-left:4px;vertical-align:top;position:relative;top:10px}
+.stat p{color:var(--mute);font-size:14px;margin-top:6px}
+
+/* contact */
+.contact{padding:6px;border-radius:44px;background:rgba(255,255,255,.04);border:1px solid var(--line);margin-bottom:60px}
+.contact .in{border-radius:38px;padding:90px 70px;position:relative;overflow:hidden;background:radial-gradient(120% 140% at 100% 0%,#4A2EEA 0%,#1A1240 45%,#0C0A18 75%);box-shadow:inset 0 1px 1px rgba(255,255,255,.15)}
+.contact h2{font-size:clamp(36px,4.4vw,68px);max-width:760px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:56px;max-width:760px}
+.door{padding:26px 26px 22px;border-radius:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;align-items:end;transition:background .6s var(--ease),transform .6s var(--ease)}
+.door:hover{background:rgba(255,255,255,.1);transform:translateY(-3px)}
+.door small{font-size:11px;letter-spacing:.2em;color:rgba(255,255,255,.6)}
+.door h4{font-size:22px;margin-top:10px;letter-spacing:-.02em}
+.door .ic{width:44px;height:44px;border-radius:99px;background:#fff;color:#0B0A14;display:grid;place-items:center;flex:none}
+footer{padding:40px 0 60px;color:var(--mute);font-size:13px;display:flex;justify-content:space-between}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(56px);filter:blur(10px);transition:opacity 1s var(--ease),transform 1.1s var(--ease),filter 1s var(--ease)}
+.rv.on{opacity:1;transform:none;filter:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+.stage .shell.rv.on.r1{transform:translateX(-50%)}
+.stage .shell.rv.r1{transform:translateX(-50%) translateY(60px)}
+.stage .shell.rv.on.r2{transform:rotate(-6deg)}
+.stage .shell.rv.on.r3{transform:rotate(5deg)}
+
+/* ===== HERO MOTION ===== */
+.r1 .core img{animation:kb 7s var(--ease) infinite alternate;transform-origin:50% 40%}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.1)}}
+.prog{position:absolute;top:10px;left:14px;right:14px;height:2px;border-radius:2px;background:rgba(255,255,255,.22);z-index:3;overflow:hidden}
+.prog i{display:block;height:100%;width:100%;background:#fff;transform-origin:0 50%;transform:scaleX(0)}
+.playing .prog i{animation:prog var(--loop,6s) linear forwards}
+@keyframes prog{to{transform:scaleX(1)}}
+.r1 .play{top:22px}
+.r2 .core,.r3 .core{animation:bob 6s var(--ease) infinite alternate}
+.r3 .core{animation-delay:-3s}
+@keyframes bob{from{transform:translateY(-6px)}to{transform:translateY(8px)}}
+.views.tick{color:#fff}
+/* crew chip: 파트너 얼굴이 한 자리씩 돌아가며 바뀐다 */
+.chip.c2 .in{min-width:270px;flex-direction:column;align-items:stretch;gap:10px}
+.crew{display:flex;justify-content:space-between;align-items:center;gap:18px}
+.crew .n small{font-family:Pretendard,sans-serif;font-size:14px;font-weight:600;margin-left:2px;color:var(--mute)}
+.faces{display:flex}
+.faces span{position:relative;width:38px;height:38px;border-radius:50%;overflow:hidden;margin-left:-10px;box-shadow:0 0 0 2px #141220;background:#1d1a2c;transform:scale(.6);opacity:0;transition:transform .7s cubic-bezier(.16,1,.3,1),opacity .4s var(--ease)}
+.faces span:first-child{margin-left:0}
+.faces.on span{transform:none;opacity:1}
+.faces img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s var(--ease)}
+.faces img.out{opacity:0}
+.crew-now{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mute)}
+.crew-now .dot{width:6px;height:6px;border-radius:50%;background:var(--lime);flex:none}
+#crewName{transition:opacity .35s var(--ease)}
+#crewName.out{opacity:0}
+.chip.c1 .arrow{animation:nudge 2.4s var(--ease) infinite}
+@keyframes nudge{0%,60%,100%{transform:none}30%{transform:translate(3px,-3px)}}
+/* scroll spread (scroll-driven, transform-compatible via translate/scale) */
+@supports (animation-timeline: scroll()){
+  .r2{animation:spreadL linear both;animation-timeline:scroll(root);animation-range:0 720px}
+  .r3{animation:spreadR linear both;animation-timeline:scroll(root);animation-range:0 720px}
+  .r1{animation:liftC linear both;animation-timeline:scroll(root);animation-range:0 720px}
+  .chip.c1{animation:floatUp linear both;animation-timeline:scroll(root);animation-range:0 720px}
+  @keyframes spreadL{to{translate:-110px 90px;opacity:.15}}
+  @keyframes spreadR{to{translate:110px 70px;opacity:.15}}
+  @keyframes liftC{to{translate:0 -60px;scale:.94}}
+  @keyframes floatUp{to{translate:30px -120px}}
+}
+
+/* ===== PROCESS ===== */
+.proc{position:relative;display:grid;grid-template-columns:repeat(7,1fr);gap:12px;padding-top:44px}
+.proc .rail{position:absolute;top:13px;left:0;right:0;height:1px;background:var(--line)}
+.proc .rail i{position:absolute;inset:0;background:linear-gradient(90deg,var(--violet),var(--violet-2) 70%,var(--lime));transform:scaleX(0);transform-origin:0 50%;transition:transform 2.4s var(--ease) .2s}
+.proc.on .rail i{transform:scaleX(1)}
+.ps{position:relative}
+.ps .dot{position:absolute;top:-38px;left:0;width:16px;height:16px;border-radius:99px;background:var(--bg);border:1px solid rgba(255,255,255,.25);transition:background .6s var(--ease),border-color .6s var(--ease)}
+.proc.on .ps .dot{background:var(--violet);border-color:var(--violet)}
+.proc.on .ps:nth-child(2) .dot{transition-delay:.3s}.proc.on .ps:nth-child(3) .dot{transition-delay:.6s}.proc.on .ps:nth-child(4) .dot{transition-delay:.9s}.proc.on .ps:nth-child(5) .dot{transition-delay:1.2s}.proc.on .ps:nth-child(6) .dot{transition-delay:1.5s}.proc.on .ps:nth-child(7) .dot{transition-delay:1.8s}.proc.on .ps:nth-child(8) .dot{transition-delay:2.1s}
+.ps .card{padding:5px;border-radius:24px;background:rgba(255,255,255,.03);border:1px solid var(--line);height:100%;transition:transform .7s var(--ease),background .7s var(--ease)}
+.ps .card .in{border-radius:19px;background:#0E0C18;box-shadow:inset 0 1px 1px rgba(255,255,255,.06);padding:22px 18px 22px;height:100%}
+.ps:hover .card{transform:translateY(-6px);background:rgba(255,255,255,.06)}
+.ps .no{font-family:"Clash Display";font-size:13px;color:var(--violet-2);letter-spacing:.08em}
+.ps h4{font-size:17px;line-height:1.35;letter-spacing:-.03em;margin:34px 0 10px;word-break:keep-all;min-height:46px}
+.ps p{font-size:13px;line-height:1.6;color:var(--mute);word-break:keep-all}
+.ps.key .card{background:linear-gradient(160deg,rgba(91,59,245,.5),rgba(91,59,245,.08));border-color:rgba(140,116,255,.4)}
+.ps.key .in{background:linear-gradient(170deg,#2A1A8F,#120D2E)}
+.ps.key .no{color:var(--lime)}
+.ps.key p{color:rgba(255,255,255,.72)}
+.proc.on .ps.key .dot{background:var(--lime);border-color:var(--lime)}
+
+
+/* ===== INQUIRY ===== */
+button.door{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%}
+.inq{position:fixed;inset:0;z-index:60;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:var(--ink);overflow:hidden}
+.inq::backdrop{background:rgba(4,4,8,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.inq .sheet{position:absolute;left:50%;top:50%;translate:-50% -50%;width:min(760px,calc(100% - 32px));max-height:calc(100dvh - 48px);display:flex;flex-direction:column;
+  padding:6px;border-radius:32px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);box-shadow:0 40px 120px -30px rgba(0,0,0,.9)}
+.inq[open] .sheet{animation:inqIn .55s var(--ease)}
+@keyframes inqIn{from{opacity:0;transform:translateY(24px) scale(.98)}}
+.inq .core2{border-radius:26px;background:#0E0C18;box-shadow:inset 0 1px 1px rgba(255,255,255,.08);display:flex;flex-direction:column;min-height:0}
+.inq header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 22px 0}
+.inq .tabs{display:flex;gap:4px;padding:4px;border-radius:99px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.inq .tabs button{font:inherit;font-size:13.5px;font-weight:600;color:var(--mute);background:none;border:0;padding:9px 16px;border-radius:99px;cursor:pointer;transition:background .4s var(--ease),color .4s var(--ease)}
+.inq .tabs button[aria-selected="true"]{background:var(--ink);color:#0B0A14}
+.inq .x{width:40px;height:40px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);cursor:pointer;font-size:18px;line-height:1;flex:none}
+.inq form{overflow:auto;padding:22px 22px 24px;overscroll-behavior:contain}
+.inq h3{font-size:24px;letter-spacing:-.03em}
+.inq .lead2{font-size:13.5px;color:var(--mute);margin:6px 0 22px;line-height:1.6}
+.inq .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px}
+.inq .full{grid-column:1/-1}
+.inq label.f{display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:600}
+.inq label.f .lb{display:block}
+.inq label.f em,.inq .fs legend em{font-style:normal;color:var(--lime);margin-left:3px}
+.inq label.f small,.inq .fs legend small{font-weight:500;color:var(--mute);margin-left:4px}
+.inq input[type=text],.inq input[type=email],.inq input[type=tel],.inq input[type=url],.inq textarea{font:inherit;font-size:14.5px;font-weight:500;color:var(--ink);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;outline:none;transition:border-color .3s var(--ease),background .3s var(--ease);width:100%}
+.inq textarea{min-height:120px;resize:vertical;line-height:1.6}
+.inq input:focus,.inq textarea:focus{border-color:var(--violet-2);background:rgba(255,255,255,.06)}
+.inq input::placeholder,.inq textarea::placeholder{color:rgba(244,242,255,.32)}
+.inq .fs{border:0;display:flex;flex-direction:column;gap:9px;font-size:13px;font-weight:600}
+.inq .chips{display:flex;flex-wrap:wrap;gap:6px}
+.inq .chips label{position:relative;cursor:pointer}
+.inq .chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.inq .chips span{display:block;font-size:13px;font-weight:500;padding:8px 13px;border-radius:99px;border:1px solid rgba(255,255,255,.14);color:var(--mute);transition:all .3s var(--ease)}
+.inq .chips input:checked+span{background:rgba(140,116,255,.18);border-color:var(--violet-2);color:var(--ink)}
+.inq .chips input:focus-visible+span{outline:2px solid var(--violet-2);outline-offset:2px}
+.inq .file{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--mute);font-weight:500}
+.inq .file input{font:inherit;font-size:13px;color:var(--mute);max-width:100%}
+.inq .file input::file-selector-button{font:inherit;font-weight:600;font-size:13px;margin-right:10px;padding:9px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:var(--ink);cursor:pointer}
+.inq .agree{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:1.6;color:var(--mute);font-weight:500;margin-top:4px}
+.inq .agree input{margin-top:3px;accent-color:var(--violet)}
+.inq .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.inq .foot{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:22px;flex-wrap:wrap}
+.inq .msg{font-size:13px;line-height:1.6;color:var(--mute)}
+.inq .msg.err{color:#FF8A8A}.inq .msg a{color:var(--ink);text-decoration:underline}
+.inq button.btn{border:0;cursor:pointer;font-family:inherit}
+.inq button.btn[disabled]{opacity:.55;cursor:progress}
+.inq .done{padding:46px 26px 50px;text-align:center}
+.inq .done b{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 18px;border-radius:99px;background:var(--lime);color:#0B0A14;font-size:24px}
+.inq .done h3{margin-bottom:8px}.inq .done p{color:var(--mute);font-size:14px;line-height:1.7}
+@media (max-width:640px){
+  .inq .sheet{left:0;right:0;top:auto;bottom:0;translate:none;width:100%;max-height:92dvh;border-radius:28px 28px 0 0;padding:5px 5px 0}
+  .inq .core2{border-radius:24px 24px 0 0}
+  .inq[open] .sheet{animation:inqUp .5s var(--ease)}
+  @keyframes inqUp{from{transform:translateY(40px);opacity:.4}}
+  .inq .grid{grid-template-columns:1fr}
+  .inq header{padding:16px 16px 0}.inq form{padding:18px 16px calc(22px + env(safe-area-inset-bottom))}
+  .inq .tabs button{padding:9px 12px;font-size:13px}
+  .inq .foot .btn{width:100%;justify-content:space-between}
+}
+
+/* ===== PARTNERS ===== */
+.pgrid{display:grid;grid-template-columns:repeat(8,1fr);gap:28px 18px}
+.pt{text-align:center;cursor:default}
+.pt .ring{position:relative;aspect-ratio:1;padding:5px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--line);transition:border-color .6s var(--ease),transform .7s var(--ease)}
+.pt .face{position:relative;border-radius:999px;overflow:hidden;width:100%;height:100%;background:#1A1826}
+.pt img{transform:scale(1.07);filter:grayscale(1) brightness(.82) contrast(1.05);transition:filter .7s var(--ease),transform 1s var(--ease)}
+.pt:hover img{filter:none;transform:scale(1.14)}
+.pt:hover .ring{border-color:rgba(140,116,255,.6);transform:translateY(-4px)}
+.pt .collab{position:absolute;left:50%;bottom:-6px;translate:-50% 0;z-index:2;white-space:nowrap;font-size:11px;font-weight:700;letter-spacing:.02em;padding:6px 10px;border-radius:99px;background:var(--lime);color:#0B0A14;opacity:0;transform:translateY(8px) scale(.9);transition:opacity .5s var(--ease),transform .6s var(--ease)}
+.pt:hover .collab{opacity:1;transform:none}
+.pt b{display:block;font-size:14.5px;letter-spacing:-.02em;margin-top:16px;word-break:keep-all}
+.pt small{display:block;font-size:12px;color:var(--mute);margin-top:3px;word-break:keep-all}
+.pt.has .ring::after{content:"";position:absolute;top:8%;right:8%;width:9px;height:9px;border-radius:9px;background:var(--lime);border:2px solid var(--bg)}
+.ptitle{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:-.01em;margin:-30px 0 28px;color:var(--ink)}
+.ptitle i{width:18px;height:1px;background:var(--violet-2)}
+.plegend{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
+.plegend i{width:9px;height:9px;border-radius:9px;background:var(--lime)}
+
+.static .hero{min-height:900px!important}.static .rv{transition:none!important}.static .track{animation:none}
+.static .r2,.static .r3,.static .r1,.static .chip.c1{animation:none}
+.static .proc .rail i,.static .proc .dot{transition:none!important}
+@media (prefers-reduced-motion:reduce){
+  .r1 .core img,.r2 .core,.r3 .core,.chip.c1 .arrow,.track{animation:none!important}
+  .r1,.r2,.r3,.chip.c1{animation:none!important}
+}
+@media (max-width:900px){
+  .proc{grid-template-columns:1fr;gap:12px;padding-top:0;padding-left:34px}
+  .proc .rail{top:0;bottom:0;left:7px;right:auto;width:1px;height:auto}
+  .proc .rail i{transform:scaleY(0);transform-origin:50% 0}
+  .proc.on .rail i{transform:scaleY(1)}
+  .ps .dot{top:24px;left:-34px}
+  .ps h4{margin-top:16px;min-height:0}
+  .pgrid{grid-template-columns:repeat(3,1fr);gap:22px 12px}
+  .wrap{padding:0 18px}
+  .nav a.l,.nav .btn{display:none}
+  .nav{padding:6px 6px 6px 18px}
+  .burger{display:grid;place-items:center;width:40px;height:40px;border-radius:99px;background:rgba(255,255,255,.08);position:relative}
+  .burger i{position:absolute;width:16px;height:1.5px;background:#fff;transition:transform .5s var(--ease)}
+  .burger i:first-child{transform:translateY(-3px)}.burger i:last-child{transform:translateY(3px)}
+  .hero{padding:130px 0 60px}
+  .hero-grid,.flow,.split{grid-template-columns:1fr}
+  .stage{height:520px;margin-top:20px}
+  .r2,.r3{display:none}
+  .chip.c1{right:0}.chip.c2{left:0}
+  .bento{grid-template-columns:1fr;grid-auto-rows:320px}
+  .case.k1,.case.k2,.case.k3,.case.k4,.case.k5{grid-column:span 1;grid-row:span 1}
+  .case.k1 .big{font-size:36px}
+  .stats{grid-template-columns:1fr 1fr}
+  .sh{flex-direction:column;align-items:start}
+  section.s{padding:90px 0}
+  .contact .in{padding:56px 26px}
+  /* mobile polish */
+  .logo{white-space:nowrap;margin-right:10px}
+  .cta{gap:8px}
+  .cta .btn{flex:1 1 100%;justify-content:space-between}
+  .stage{height:580px}
+  .r1{top:46px}
+  .chip.c1{top:0;right:0}
+  .chip.c1 .in{padding:10px 14px;gap:10px}
+  .chip.c1 .n{font-size:17px}
+  .chip.c2{bottom:-4px;left:0;right:0;margin:0 auto;width:max-content}
+  .chip.c2 .in{min-width:250px}
+  .step h3{margin-top:36px}
+  .stats{gap:8px 16px}
+  .stat{padding:28px 0 0}
+  .stat .n{font-size:40px;white-space:nowrap}
+  .stat .n sup{font-size:16px;top:6px}
+  .stat p{font-size:13px;word-break:keep-all}
+  footer{flex-direction:column;gap:8px}
+}
+/* touch: hover가 없으니 협업 배지를 항상 노출 */
+.plegend .touch{display:none}
+@media (hover:none){
+  .pt .collab{opacity:1;transform:none}
+  .pt.has img{filter:grayscale(.15)}
+  .plegend .mouse{display:none}.plegend .touch{display:inline}
+}
+</style>
+<style>p,.lede,.sub,.big{text-wrap:pretty}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap">
+<style>body{font-family:"Pretendard Variable",Pretendard,"Noto Sans SC",sans-serif}*{word-break:normal!important;line-break:strict}h1,h2,h3,h4,.pt b,.pt small{text-wrap:balance}h2{font-size:clamp(30px,3.1vw,48px)}</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="logo" href="#"><i></i>STYLE DADDY</a>
+  <a class="l" href="#process">Process</a>
+  <a class="l" href="#business">Business</a>
+  <a class="l" href="#cases">Cases</a>
+  <a class="l" href="#partners">Partners</a>
+  <div class="langs" aria-label="Language"><a href="/" hreflang="ko" lang="ko" title="한국어">KO</a><a href="/en/" hreflang="en" lang="en" title="English">EN</a><a href="/ja/" hreflang="ja" lang="ja" title="日本語">JA</a><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans" title="简体中文" aria-current="true">ZH</a></div>
+  <a class="btn btn-p" href="#contact">联系我们<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  <button class="burger" aria-label="菜单"><i></i><i></i></button>
+</nav>
+
+<header class="hero">
+  <div class="orb o1"></div><div class="orb o2"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow rv"><b></b>Influencer Media Commerce Group</span>
+      <h1 class="rv d1">把网红内容<br>转化为<span class="v">真实购买</span>。</h1>
+      <p class="lead rv d2">STYLE DADDY 是一家网红媒体电商集团，为每位网红找到契合其频道的商品，从 Reels 策划、销售运营到联名品牌上市全程同行。</p>
+      <div class="cta rv d3">
+        <a class="btn btn-p" href="#contact" data-inq="brand">品牌入驻咨询<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <a class="btn btn-g" href="#contact" data-inq="creator">网红合作<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="shell r2 rv d2"><div class="core"><img src="../assets/reel5.jpg" alt=""><div class="meta"><div class="views">236.8万</div><small>播放量 · Reels</small></div></div></div>
+      <div class="shell r3 rv d3"><div class="core"><img src="../assets/reel3.jpg" alt=""><div class="meta"><div class="views">368.6万</div><small>播放量 · Reels</small></div></div></div>
+      <div class="shell r1 rv d1" id="reel"><div class="core"><div class="prog"><i></i></div><img src="../assets/reel1.jpg" alt="美容仪 Reels"><span class="play"><i></i>REELS</span><div class="meta"><div class="views" id="views">567.6万</div><small>播放量 · 美容仪 Reels</small></div></div></div>
+      <a class="chip c1 rv d4" href="https://jinsol72222.cafe24.com/" target="_blank" rel="noopener" aria-label="STYLE DADDY 自有平台（在新窗口打开）"><div class="in"><span class="arrow"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span><div><div class="k">View → Purchase</div><div class="n">自有平台</div></div></div></a>
+      <div class="chip c2 rv d4" id="crewChip"><div class="in">
+        <div class="k">合作过的明星与网红</div>
+        <div class="crew"><div class="faces" id="crewFaces"></div><div class="n"><span id="crewN">1,500</span><small>+</small></div></div>
+        <div class="crew-now"><span class="dot"></span><span id="crewName">GD × SOMOS</span></div>
+      </div></div>
+    </div>
+  </div>
+</header>
+
+<div class="marq" aria-hidden="true"><div class="track">
+  <span><img src="../assets/p/01.jpg" alt="" loading="lazy"><b>GD</b> × SOMOS<em>/</em></span><span><img src="../assets/p/04.jpg" alt="" loading="lazy"><b>Yoon Nam-no 主厨</b> × Bokdamju<em>/</em></span><span><img src="../assets/p/08.jpg" alt="" loading="lazy"><b>朴娜莱</b> × Hapiball<em>/</em></span><span><img src="../assets/p/05.jpg" alt="" loading="lazy"><b>安成宰 主厨</b> × 嗨棒<em>/</em></span><span><img src="../assets/p/07.jpg" alt="" loading="lazy"><b>权恩妃</b> × Spaal<em>/</em></span><span><img src="../assets/p/02.jpg" alt="" loading="lazy"><b>秋成勋</b> × AKI<em>/</em></span><span><img src="../assets/p/09.jpg" alt="" loading="lazy"><b>ITZY 彩领</b> × Well247<em>/</em></span><span><img src="../assets/p/06.jpg" alt="" loading="lazy"><b>崔铉硕 主厨</b> × Ronnefeldt<em>/</em></span>
+  <span><img src="../assets/p/01.jpg" alt="" loading="lazy"><b>GD</b> × SOMOS<em>/</em></span><span><img src="../assets/p/04.jpg" alt="" loading="lazy"><b>Yoon Nam-no 主厨</b> × Bokdamju<em>/</em></span><span><img src="../assets/p/08.jpg" alt="" loading="lazy"><b>朴娜莱</b> × Hapiball<em>/</em></span><span><img src="../assets/p/05.jpg" alt="" loading="lazy"><b>安成宰 主厨</b> × 嗨棒<em>/</em></span><span><img src="../assets/p/07.jpg" alt="" loading="lazy"><b>权恩妃</b> × Spaal<em>/</em></span><span><img src="../assets/p/02.jpg" alt="" loading="lazy"><b>秋成勋</b> × AKI<em>/</em></span><span><img src="../assets/p/09.jpg" alt="" loading="lazy"><b>ITZY 彩领</b> × Well247<em>/</em></span><span><img src="../assets/p/06.jpg" alt="" loading="lazy"><b>崔铉硕 主厨</b> × Ronnefeldt<em>/</em></span>
+</div></div>
+
+<section class="s" id="business">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="eyebrow rv"><b></b>Business</span><h2 class="rv d1">从内容到销售，<br>从销售到品牌。</h2></div>
+      <p class="rv d2">三项业务并非各自为战。Reels 上验证的反响带动团购，团购数据又延伸为联名品牌。</p>
+    </div>
+    <div class="flow">
+      <div class="link"></div>
+      <article class="step rv"><div class="in"><span class="no">01 — REELS</span><h3>Reels 媒体电商</h3><p>分析网红已有内容与粉丝反响，策划契合频道的商品与 Reels 概念，让销售在日常内容中自然发生。</p><div class="tags"><span>频道分析</span><span>Reels 策划</span><span>购买路径</span></div></div></article>
+      <article class="step rv d1"><div class="in"><span class="no">02 — GROUP BUY</span><h3>团购 · 主题专场</h3><p>匹配商品与网红，共同确定销售组合、档期与内容方向，运营团购与主题专场。</p><div class="tags"><span>商品匹配</span><span>销售组合</span><span>运营与结算</span></div></div></article>
+      <article class="step hl rv d2"><div class="in"><span class="no">03 — CO-BRAND</span><h3>联名品牌上市</h3><p>基于销售中验证的顾客反响，与明星、网红共同策划产品概念、包装与定价，并一起推进上市与销售。</p><div class="tags"><span>产品策划</span><span>包装</span><span>上市与销售</span></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="process" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="eyebrow rv"><b></b>Process</span><h2 class="rv d1">从入驻到反馈，<br>7 个步骤全程同行。</h2></div>
+      <p class="rv d2">从商品测试到销售结果复盘，分阶段推进。每一次销售都成为下一次内容与策划的数据。</p>
+    </div>
+    <div class="proc rv">
+      <div class="rail"><i></i></div>
+      <div class="ps"><span class="dot"></span><div class="card"><div class="in"><span class="no">01</span><h4>入驻申请</h4><p>收到品牌与商品信息后，评估合作可行性。</p></div></div></div>
+      <div class="ps"><span class="dot"></span><div class="card"><div class="in"><span class="no">02</span><h4>商品测试</h4><p>亲自试用，找出适合在内容中呈现的卖点。</p></div></div></div>
+      <div class="ps"><span class="dot"></span><div class="card"><div class="in"><span class="no">03</span><h4>网红匹配 · 内容策划</h4><p>策划契合频道与粉丝反响的网红及 Reels。</p></div></div></div>
+      <div class="ps key"><span class="dot"></span><div class="card"><div class="in"><span class="no">04 · KEY</span><h4>推广内容发布</h4><p>网红以自己的风格发布内容，引导粉丝购买。</p></div></div></div>
+      <div class="ps"><span class="dot"></span><div class="card"><div class="in"><span class="no">05</span><h4>促进销售</h4><p>通过团购、主题专场与限时特价拉升销售势头。</p></div></div></div>
+      <div class="ps"><span class="dot"></span><div class="card"><div class="in"><span class="no">06</span><h4>配送 · 销售结算</h4><p>从订单、配送到销售结算全程负责。</p></div></div></div>
+      <div class="ps"><span class="dot"></span><div class="card"><div class="in"><span class="no">07</span><h4>销售复盘 · 反馈</h4><p>分析播放与购买反响，反映到下一次策划中。</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="cases" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="eyebrow rv"><b></b>Selected Cases</span><h2 class="rv d1">用数字证明的合作</h2></div>
+      <a class="btn btn-g rv d2" href="#">查看全部案例<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+    </div>
+    <div class="bento">
+      <article class="case k1 rv"><div class="in"><img src="../assets/gd.jpg" alt="GD"><div class="cap"><div class="who">GD × SOMOS · Tequila</div><div class="big">首批货品<br><span class="lime">全部售罄</span></div><div class="sub">融入首尔夜景的标志性酒瓶</div></div></div></article>
+      <article class="case k2 rv d1"><div class="in"><img src="../assets/bokdamju.jpg" alt="Bokdamju"><div class="cap"><div class="who">Yoon Nam-no 主厨 × Bokdamju</div><div class="big">单月销售 30 亿韩元</div><div class="sub">上市 7 天登顶 7-Eleven 传统酒榜首</div></div></div></article>
+      <article class="case k3 rv"><div class="in"><img src="../assets/narae.jpg" alt="朴娜莱" style="object-position:50% 20%"><div class="cap"><div class="who">朴娜莱 × Hapiball</div><div class="big">500 万罐</div><div class="sub">6 个月累计销量</div></div></div></article>
+      <article class="case k4 rv d1"><div class="in"><img src="../assets/eunbi.jpg" alt="权恩妃"><div class="cap"><div class="who">权恩妃 × Spaal</div><div class="big">25 万台</div><div class="sub">小腿按摩器累计销量</div></div></div></article>
+      <article class="case k5 rv d2"><div class="in"><img src="../assets/ahn.jpg" alt="安成宰" style="object-position:50% 15%"><div class="cap"><div class="who">安成宰 主厨 × 嗨棒</div><div class="big">100 万罐</div><div class="sub">2 个月 · GS25 独家发售</div></div></div></article>
+    </div>
+
+    <div class="stats">
+      <div class="stat rv"><div class="n">2008<sup>~</sup></div><p>开始运营新媒体渠道</p></div>
+      <div class="stat rv d1"><div class="n">800<sup>万+</sup></div><p>崔铉硕×Ronnefeldt 2 个月内容播放量</p></div>
+      <div class="stat rv d2"><div class="n">1,500<sup>人+</sup></div><p>圣水快闪店单日访客</p></div>
+      <div class="stat rv d3"><div class="n">1,500<sup>+</sup></div><p>合作明星与网红</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="partners" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="eyebrow rv"><b></b>Partner Celeb &amp; Influencer</span><h2 class="rv d1">从艺人、主厨到创作者，<br>已携手 1,500 多位伙伴。</h2></div>
+      <div class="plegend rv d2"><i></i><span class="mouse">将鼠标移到照片上即可查看合作品牌</span><span class="touch">青柠色标签为与 STYLE DADDY 合作的品牌</span></div>
+    </div>
+    <p class="ptitle rv"><i></i>代表合作伙伴</p>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<section class="s" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact rv"><div class="in">
+      <span class="eyebrow"><b></b>Contact</span>
+      <h2>下一个售罄案例，<br>一起来打造吧？</h2>
+      <div class="split">
+        <button type="button" class="door" data-inq="brand"><div><small>FOR BRANDS</small><h4>品牌入驻咨询</h4></div><span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button>
+        <button type="button" class="door" data-inq="creator"><div><small>FOR CREATORS</small><h4>网红合作咨询</h4></div><span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button>
+      </div>
+    </div></div>
+    <footer><span>© STYLE DADDY Inc.</span><span>contact@style-daddy.com · 首尔市麻浦区东幕路3街45号</span></footer>
+  </div>
+</section>
+
+
+<dialog class="inq" id="inq" aria-labelledby="inqTitle">
+  <div class="sheet"><div class="core2">
+    <header><div class="tabs" role="tablist" id="inqTitle" aria-label="咨询类型"><button type="button" role="tab" data-tab="brand" aria-selected="true">品牌入驻咨询</button><button type="button" role="tab" data-tab="creator" aria-selected="false">网红合作咨询</button></div><button type="button" class="x" aria-label="关闭" data-close>×</button></header>
+    <form class="pane" data-type="brand" novalidate>
+        <input type="hidden" name="type" value="brand"><input type="hidden" name="lang" value="zh">
+        <h3>品牌入驻咨询</h3><p class="lead2">我们确认内容后，将由负责人与您联系。 <em style="font-style:normal;color:var(--lime)">*</em> 为必填项。</p>
+        <div class="grid">
+          <label class="f"><span class="lb">公司 · 品牌名称<em>*</em></span><input type="text" name="company" required placeholder="例：STYLE DADDY"></label>
+          <label class="f"><span class="lb">联系人姓名<em>*</em></span><input type="text" name="name" required placeholder="张伟"></label>
+          <label class="f"><span class="lb">联系电话<em>*</em></span><input type="tel" name="phone" required placeholder="请含国家/地区区号" autocomplete="tel"></label>
+          <label class="f"><span class="lb">电子邮箱<em>*</em></span><input type="email" name="email" required placeholder="name@company.com" autocomplete="email"></label>
+          <fieldset class="fs full"><legend>商品类别<em>*</em></legend><div class="chips"><label><input type="radio" name="category" value="美妆" required><span>美妆</span></label><label><input type="radio" name="category" value="时尚"><span>时尚</span></label><label><input type="radio" name="category" value="食品"><span>食品</span></label><label><input type="radio" name="category" value="家居"><span>家居</span></label><label><input type="radio" name="category" value="其他"><span>其他</span></label></div></fieldset>
+          <label class="f full"><span class="lb">品牌官网或 Instagram<small>选填</small></span><input type="text" name="site" placeholder="https:// 或 @Instagram 账号"></label>
+          <fieldset class="fs full"><legend>希望的合作方式<small>选填 · 可多选</small></legend><div class="chips"><label><input type="checkbox" name="ways" value="团购"><span>团购</span></label><label><input type="checkbox" name="ways" value="入驻自有商城"><span>入驻自有商城</span></label><label><input type="checkbox" name="ways" value="联名商品开发"><span>联名商品开发</span></label><label><input type="checkbox" name="ways" value="沟通后决定"><span>沟通后决定</span></label></div></fieldset>
+          <label class="f full"><span class="lb">预计时间与预算<small>选填</small></span><input type="text" name="plan" placeholder="例：3 月上市，每月约 5 万元"></label>
+          <label class="f full"><span class="lb">咨询内容<em>*</em></span><textarea name="message" required placeholder="请随意填写商品介绍、希望的合作方向等。"></textarea></label>
+          <label class="f full"><span class="lb">附上介绍资料<small>选填 · PDF、PPT 或图片，10MB 以内</small></span><span class="file"><input type="file" name="file" accept=".pdf,.ppt,.pptx,.key,.doc,.docx,.hwp,.jpg,.jpeg,.png,.zip"></span></label>
+        </div>
+        <div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+        <label class="agree"><input type="checkbox" name="agree" value="yes" required><span>（必填）我同意为回复咨询而收集和使用所填信息。信息将在咨询处理完毕后保存一年，随后销毁。</span></label>
+        <div class="foot"><p class="msg" role="status"></p><button class="btn btn-p" type="submit">提交咨询<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button></div>
+      </form>
+    <form class="pane" data-type="creator" novalidate hidden>
+        <input type="hidden" name="type" value="creator"><input type="hidden" name="lang" value="zh">
+        <h3>网红合作咨询</h3><p class="lead2">我们查看您的频道后，将由负责人与您联系。 <em style="font-style:normal;color:var(--lime)">*</em> 为必填项。</p>
+        <div class="grid">
+          <label class="f"><span class="lb">账号名称<em>*</em></span><input type="text" name="handle" required placeholder="您在频道上使用的名称"></label>
+          <label class="f"><span class="lb">姓名<em>*</em></span><input type="text" name="name" required placeholder="张伟"></label>
+          <label class="f full"><span class="lb">联系电话<em>*</em></span><input type="tel" name="phone" required placeholder="请含国家/地区区号" autocomplete="tel"></label>
+          <label class="f full"><span class="lb">主要频道链接<em>*</em></span><input type="text" name="channel" required placeholder="Instagram、YouTube、TikTok 等频道链接"></label>
+          <label class="f"><span class="lb">粉丝数<small>选填</small></span><input type="text" name="followers" placeholder="例：12 万"></label>
+          <div></div>
+          <fieldset class="fs full"><legend>主要领域<small>选填 · 可多选</small></legend><div class="chips"><label><input type="checkbox" name="fields" value="时尚"><span>时尚</span></label><label><input type="checkbox" name="fields" value="美妆"><span>美妆</span></label><label><input type="checkbox" name="fields" value="美食"><span>美食</span></label><label><input type="checkbox" name="fields" value="育儿"><span>育儿</span></label><label><input type="checkbox" name="fields" value="生活方式"><span>生活方式</span></label><label><input type="checkbox" name="fields" value="其他"><span>其他</span></label></div></fieldset>
+          <fieldset class="fs full"><legend>感兴趣的合作<small>选填 · 可多选</small></legend><div class="chips"><label><input type="checkbox" name="interests" value="团购"><span>团购</span></label><label><input type="checkbox" name="interests" value="打造自有品牌"><span>打造自有品牌</span></label><label><input type="checkbox" name="interests" value="广告"><span>广告</span></label><label><input type="checkbox" name="interests" value="其他"><span>其他</span></label></div></fieldset>
+          <label class="f full"><span class="lb">想说的话<em>*</em></span><textarea name="message" required placeholder="请随意填写频道介绍、希望的合作方向等。"></textarea></label>
+        </div>
+        <div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+        <label class="agree"><input type="checkbox" name="agree" value="yes" required><span>（必填）我同意为回复咨询而收集和使用所填信息。信息将在咨询处理完毕后保存一年，随后销毁。</span></label>
+        <div class="foot"><p class="msg" role="status"></p><button class="btn btn-p" type="submit">提交咨询<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button></div>
+      </form>
+    <div class="done" hidden><b>✓</b><h3>已收到您的咨询</h3><p>已发送至 contact@style-daddy.com。<br>确认后负责人将与您联系。</p><div style="margin-top:22px"><button type="button" class="btn btn-g" data-close>关闭<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button></div></div>
+  </div></div>
+</dialog>
+
+<script>
+/* 代表合作伙伴 24명 (회사소개서 기준, Choi Si-hoon·옥순 협업 브랜드는 고객 요청으로 반영). 협업 브랜드가 있는 경우만 배지 */
+const P=[['GD','艺人','SOMOS'],['秋成勋','格斗选手 · 艺人','AKI'],['矢野志保','模特'],['Yoon Nam-no 主厨','主厨','Bokdamju'],['安成宰 主厨','主厨','嗨棒'],['崔铉硕 主厨','主厨','Ronnefeldt'],['权恩妃','艺人','Spaal'],['朴娜莱','喜剧人 · 艺人','Hapiball'],
+['ITZY 彩领','艺人','Well247'],['Lim Bo-ra','模特 · 创作者','Purplish'],['Koo Hyun-ho','健身创作者','Bodynine'],['Elssaem','发型师','Aheads'],['Yeons Couple','情侣创作者','Couple Pajama'],['Aoori','创作者'],['Go Mal-suk','创作者'],['《我是 SOLO》16 期 玉顺','网红','Beautybam'],
+['《我是 SOLO》22 期 玉顺','网红','Shark'],['赵贤英','Rainbow · 赵贤英TV'],['Serri','Dal Shabet · Serri Day'],['Choi Si-hoon','《单身即地狱》 · 网红'],['Jjeongdae','Jjeongdae 时尚生活'],['Ellin','Crayon Pop · Hi Ellin'],['Choi Jin-heon','Heon’s Daily'],['Lee Jung-hwan','Cog TV']];
+document.getElementById('pgrid').innerHTML=P.map((p,i)=>`<div class="pt rv d${i%4}${p[2]?' has':''}"><div class="ring"><div class="face"><img src="../assets/p/${String(i+1).padStart(2,'0')}.jpg" alt="${p[0]}" loading="lazy"></div>${p[2]?`<span class="collab">× ${p[2]}</span>`:''}</div><b>${p[0]}</b><small>${p[1]}</small></div>`).join('');
+
+const STATIC=location.search.includes('static');
+const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(STATIC){document.documentElement.classList.add('static');document.querySelectorAll('.rv').forEach(e=>e.classList.add('on'))}
+
+/* hero loop: 릴스 조회수 카운트업 */
+(function(){
+  const views=document.getElementById('views');
+  if(STATIC||REDUCED) return;
+  const reel=document.getElementById('reel');
+  const LOOP=6000,COUNT=2600,TARGET=567.6;
+  reel.style.setProperty('--loop',LOOP+'ms');
+  const ease=t=>1-Math.pow(1-t,4);
+  function cycle(){
+    reel.classList.remove('playing');void reel.offsetWidth;reel.classList.add('playing');
+    const t0=performance.now();
+    (function f(now){
+      const t=Math.min(1,(now-t0)/COUNT);
+      views.textContent=(TARGET*ease(t)).toFixed(1)+'万';
+      if(t<1) requestAnimationFrame(f);
+    })(t0);
+  }
+  setTimeout(()=>{cycle();setInterval(cycle,LOOP)},900);
+})();
+
+/* crew chip: 파트너 24명 얼굴이 다섯 자리에서 한 자리씩 차례로 바뀐다 */
+(function(){
+  const box=document.getElementById('crewFaces'),name=document.getElementById('crewName'),SLOTS=5;
+  const label=i=>P[i][2]?`${P[i][0]} × ${P[i][2]}`:P[i][0];
+  const src=i=>`../assets/p/${String(i+1).padStart(2,'0')}.jpg`;
+  box.innerHTML=Array.from({length:SLOTS},(_,i)=>`<span style="transition-delay:${i*90}ms"><img src="${src(i)}" alt=""></span>`).join('');
+  name.textContent=label(0);
+  const show=()=>box.classList.add('on');
+  if(STATIC||REDUCED){show();return}
+  setTimeout(show,700);
+  let next=SLOTS,slot=0,shown=0;
+  setInterval(()=>{
+    const cell=box.children[slot],old=cell.querySelector('img'),img=new Image();
+    img.src=src(next);img.alt='';img.className='out';
+    img.onload=()=>{cell.appendChild(img);requestAnimationFrame(()=>{img.classList.remove('out');old.classList.add('out');setTimeout(()=>old.remove(),700)})};
+    name.classList.add('out');
+    const i=next;setTimeout(()=>{name.textContent=label(i);name.classList.remove('out')},350);
+    slot=(slot+1)%SLOTS;next=(next+1)%P.length;
+  },2200);
+})();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* 문의 폼: 브랜드 입점 / 网红合作. /api/inquiry(worker/sd-inquiry.js)가 contact@style-daddy.com으로 보낸다 */
+(function(){
+  const dlg=document.getElementById('inq'); if(!dlg) return;
+  const panes=dlg.querySelectorAll('form.pane'),tabs=dlg.querySelectorAll('[data-tab]'),done=dlg.querySelector('.done'),TO='contact@style-daddy.com';
+  const show=t=>{tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t));panes.forEach(p=>p.hidden=p.dataset.type!==t);done.hidden=true};
+  const open=t=>{show(t);dlg.showModal();document.documentElement.style.overflow='hidden';setTimeout(()=>dlg.querySelector('form.pane:not([hidden]) input:not([type=hidden])')?.focus(),60)};
+  document.querySelectorAll('[data-inq]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.inq)}));
+  tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.tab)));
+  dlg.addEventListener('close',()=>{document.documentElement.style.overflow=''});
+  dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('[data-close]'))dlg.close()});
+  const LABEL={company:'公司 · 品牌名称',name:'姓名',phone:'联系电话',email:'电子邮箱',category:'商品类别',message:'内容',handle:'账号名称',channel:'主要频道链接',agree:'个人信息使用同意'};
+  panes.forEach(form=>form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const msg=form.querySelector('.msg'),btn=form.querySelector('button[type=submit]');
+    msg.className='msg';msg.textContent='';
+    const bad=[...form.querySelectorAll('[required]')].find(el=>el.type==='radio'?!form.querySelector(`[name="${el.name}"]:checked`):el.type==='checkbox'?!el.checked:!el.value.trim()||!el.checkValidity());
+    if(bad){msg.className='msg err';msg.textContent=`请检查${LABEL[bad.name]||'必填项'}。`;(bad.type==='radio'?bad:bad).focus();return}
+    const file=form.querySelector('input[type=file]')?.files[0];
+    if(file&&file.size>10*1024*1024){msg.className='msg err';msg.textContent='附件请控制在 10MB 以内。';return}
+    btn.disabled=true;msg.textContent='发送中…';
+    try{
+      const r=await fetch('/api/inquiry',{method:'POST',body:new FormData(form)});
+      if(!r.ok) throw new Error((await r.json().catch(()=>({}))).error||r.status);
+      form.reset();panes.forEach(p=>p.hidden=true);done.hidden=false;
+    }catch(err){
+      const fd=new FormData(form),lines=[];
+      for(const [k,v] of fd) if(typeof v==='string'&&v&&!['type','website','agree'].includes(k)) lines.push(`${LABEL[k]||k}: ${v}`);
+      const title=form.querySelector('h3').textContent;
+      const href=`mailto:${TO}?subject=${encodeURIComponent('['+title+'] 官网咨询')}&body=${encodeURIComponent(lines.join('\n'))}`;
+      msg.className='msg err';msg.innerHTML=`暂时无法发送。请发邮件至 <a href="${href}">${TO}</a>${file?'（请将附件直接添加到邮件中）':''}。`;
+    }finally{btn.disabled=false}
+  }));
+})();
+</script>
+</body>
+</html>

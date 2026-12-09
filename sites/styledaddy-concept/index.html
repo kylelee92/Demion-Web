@@ -11,6 +11,11 @@
 <meta property="og:description" content="릴스 기획부터 판매 운영, 공동 브랜드 론칭까지 함께하는 인플루언서 미디어 커머스 전문 그룹.">
 <meta property="og:image" content="https://sd.demion.co/assets/og.jpg">
 <meta property="og:url" content="https://sd.demion.co/">
+<link rel="alternate" hreflang="ko" href="https://sd.demion.co/">
+<link rel="alternate" hreflang="en" href="https://sd.demion.co/en/">
+<link rel="alternate" hreflang="ja" href="https://sd.demion.co/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://sd.demion.co/zh/">
+<link rel="alternate" hreflang="x-default" href="https://sd.demion.co/">
 <meta name="theme-color" content="#07070C">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
@@ -42,6 +47,13 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
 .nav a.l{font-size:13px;color:var(--mute);padding:9px 14px;border-radius:999px;transition:color .5s var(--ease),background .5s var(--ease)}
 .nav a.l:hover{color:var(--ink);background:rgba(255,255,255,.06)}
 .burger{display:none}
+
+/* language switch */
+.langs{display:flex;gap:2px;margin:0 6px 0 2px;padding:3px;border-radius:999px;background:rgba(255,255,255,.05)}
+.langs a{font-size:11px;font-weight:600;letter-spacing:.05em;color:var(--mute);padding:6px 8px;border-radius:999px;transition:color .5s var(--ease),background .5s var(--ease)}
+.langs a:hover{color:var(--ink)}
+.langs a[aria-current]{color:#0B0A14;background:var(--ink)}
+@media (max-width:900px){.langs{margin-left:auto}.langs a{padding:6px 7px}}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;gap:14px;padding:7px 7px 7px 24px;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap;
@@ -89,7 +101,8 @@ h1 .v{color:var(--violet-2)}
 /* conversion chip */
 .chip{position:absolute;z-index:5;padding:5px;border-radius:22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
 .chip .in{border-radius:17px;padding:14px 18px;background:rgba(20,18,32,.92);box-shadow:inset 0 1px 1px rgba(255,255,255,.12);display:flex;align-items:center;gap:14px}
-.chip.c1{right:-6px;top:20px}
+.chip.c1{right:-6px;top:20px;transition:background .5s var(--ease)}
+a.chip.c1:hover{background:rgba(255,255,255,.12)}
 .chip.c2{left:-10px;bottom:46px}
 .chip .k{font-size:11px;color:var(--mute)}
 .chip .n{font-family:"Clash Display";font-size:22px;font-weight:600}
@@ -233,6 +246,66 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;display:flex;justify
 .ps.key p{color:rgba(255,255,255,.72)}
 .proc.on .ps.key .dot{background:var(--lime);border-color:var(--lime)}
 
+
+/* ===== INQUIRY ===== */
+button.door{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%}
+.inq{position:fixed;inset:0;z-index:60;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:var(--ink);overflow:hidden}
+.inq::backdrop{background:rgba(4,4,8,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.inq .sheet{position:absolute;left:50%;top:50%;translate:-50% -50%;width:min(760px,calc(100% - 32px));max-height:calc(100dvh - 48px);display:flex;flex-direction:column;
+  padding:6px;border-radius:32px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);box-shadow:0 40px 120px -30px rgba(0,0,0,.9)}
+.inq[open] .sheet{animation:inqIn .55s var(--ease)}
+@keyframes inqIn{from{opacity:0;transform:translateY(24px) scale(.98)}}
+.inq .core2{border-radius:26px;background:#0E0C18;box-shadow:inset 0 1px 1px rgba(255,255,255,.08);display:flex;flex-direction:column;min-height:0}
+.inq header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 22px 0}
+.inq .tabs{display:flex;gap:4px;padding:4px;border-radius:99px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.inq .tabs button{font:inherit;font-size:13.5px;font-weight:600;color:var(--mute);background:none;border:0;padding:9px 16px;border-radius:99px;cursor:pointer;transition:background .4s var(--ease),color .4s var(--ease)}
+.inq .tabs button[aria-selected="true"]{background:var(--ink);color:#0B0A14}
+.inq .x{width:40px;height:40px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);cursor:pointer;font-size:18px;line-height:1;flex:none}
+.inq form{overflow:auto;padding:22px 22px 24px;overscroll-behavior:contain}
+.inq h3{font-size:24px;letter-spacing:-.03em}
+.inq .lead2{font-size:13.5px;color:var(--mute);margin:6px 0 22px;line-height:1.6}
+.inq .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px}
+.inq .full{grid-column:1/-1}
+.inq label.f{display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:600}
+.inq label.f .lb{display:block}
+.inq label.f em,.inq .fs legend em{font-style:normal;color:var(--lime);margin-left:3px}
+.inq label.f small,.inq .fs legend small{font-weight:500;color:var(--mute);margin-left:4px}
+.inq input[type=text],.inq input[type=email],.inq input[type=tel],.inq input[type=url],.inq textarea{font:inherit;font-size:14.5px;font-weight:500;color:var(--ink);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;outline:none;transition:border-color .3s var(--ease),background .3s var(--ease);width:100%}
+.inq textarea{min-height:120px;resize:vertical;line-height:1.6}
+.inq input:focus,.inq textarea:focus{border-color:var(--violet-2);background:rgba(255,255,255,.06)}
+.inq input::placeholder,.inq textarea::placeholder{color:rgba(244,242,255,.32)}
+.inq .fs{border:0;display:flex;flex-direction:column;gap:9px;font-size:13px;font-weight:600}
+.inq .chips{display:flex;flex-wrap:wrap;gap:6px}
+.inq .chips label{position:relative;cursor:pointer}
+.inq .chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.inq .chips span{display:block;font-size:13px;font-weight:500;padding:8px 13px;border-radius:99px;border:1px solid rgba(255,255,255,.14);color:var(--mute);transition:all .3s var(--ease)}
+.inq .chips input:checked+span{background:rgba(140,116,255,.18);border-color:var(--violet-2);color:var(--ink)}
+.inq .chips input:focus-visible+span{outline:2px solid var(--violet-2);outline-offset:2px}
+.inq .file{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--mute);font-weight:500}
+.inq .file input{font:inherit;font-size:13px;color:var(--mute);max-width:100%}
+.inq .file input::file-selector-button{font:inherit;font-weight:600;font-size:13px;margin-right:10px;padding:9px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:var(--ink);cursor:pointer}
+.inq .agree{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:1.6;color:var(--mute);font-weight:500;margin-top:4px}
+.inq .agree input{margin-top:3px;accent-color:var(--violet)}
+.inq .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.inq .foot{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:22px;flex-wrap:wrap}
+.inq .msg{font-size:13px;line-height:1.6;color:var(--mute)}
+.inq .msg.err{color:#FF8A8A}.inq .msg a{color:var(--ink);text-decoration:underline}
+.inq button.btn{border:0;cursor:pointer;font-family:inherit}
+.inq button.btn[disabled]{opacity:.55;cursor:progress}
+.inq .done{padding:46px 26px 50px;text-align:center}
+.inq .done b{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 18px;border-radius:99px;background:var(--lime);color:#0B0A14;font-size:24px}
+.inq .done h3{margin-bottom:8px}.inq .done p{color:var(--mute);font-size:14px;line-height:1.7}
+@media (max-width:640px){
+  .inq .sheet{left:0;right:0;top:auto;bottom:0;translate:none;width:100%;max-height:92dvh;border-radius:28px 28px 0 0;padding:5px 5px 0}
+  .inq .core2{border-radius:24px 24px 0 0}
+  .inq[open] .sheet{animation:inqUp .5s var(--ease)}
+  @keyframes inqUp{from{transform:translateY(40px);opacity:.4}}
+  .inq .grid{grid-template-columns:1fr}
+  .inq header{padding:16px 16px 0}.inq form{padding:18px 16px calc(22px + env(safe-area-inset-bottom))}
+  .inq .tabs button{padding:9px 12px;font-size:13px}
+  .inq .foot .btn{width:100%;justify-content:space-between}
+}
+
 /* ===== PARTNERS ===== */
 .pgrid{display:grid;grid-template-columns:repeat(8,1fr);gap:28px 18px}
 .pt{text-align:center;cursor:default}
@@ -246,6 +319,8 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;display:flex;justify
 .pt b{display:block;font-size:14.5px;letter-spacing:-.02em;margin-top:16px;word-break:keep-all}
 .pt small{display:block;font-size:12px;color:var(--mute);margin-top:3px;word-break:keep-all}
 .pt.has .ring::after{content:"";position:absolute;top:8%;right:8%;width:9px;height:9px;border-radius:9px;background:var(--lime);border:2px solid var(--bg)}
+.ptitle{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:-.01em;margin:-30px 0 28px;color:var(--ink)}
+.ptitle i{width:18px;height:1px;background:var(--violet-2)}
 .plegend{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
 .plegend i{width:9px;height:9px;border-radius:9px;background:var(--lime)}
 
@@ -318,6 +393,7 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;display:flex;justify
   <a class="l" href="#business">Business</a>
   <a class="l" href="#cases">Cases</a>
   <a class="l" href="#partners">Partners</a>
+  <div class="langs" aria-label="Language"><a href="/" hreflang="ko" lang="ko" title="한국어" aria-current="true">KO</a><a href="/en/" hreflang="en" lang="en" title="English">EN</a><a href="/ja/" hreflang="ja" lang="ja" title="日本語">JA</a><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans" title="简体中文">ZH</a></div>
   <a class="btn btn-p" href="#contact">문의하기<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
   <button class="burger" aria-label="메뉴"><i></i><i></i></button>
 </nav>
@@ -330,8 +406,8 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;display:flex;justify
       <h1 class="rv d1">인플루언서 콘텐츠를<br><span class="v">실제 구매로</span> 연결합니다.</h1>
       <p class="lead rv d2">스타일대디는 인플루언서의 채널에 맞는 상품을 찾고, 릴스 기획부터 판매 운영, 공동 브랜드 론칭까지 함께하는 인플루언서 미디어 커머스 전문 그룹입니다.</p>
       <div class="cta rv d3">
-        <a class="btn btn-p" href="#contact">브랜드 입점 문의<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
-        <a class="btn btn-g" href="#contact">인플루언서 협업<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <a class="btn btn-p" href="#contact" data-inq="brand">브랜드 입점 문의<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <a class="btn btn-g" href="#contact" data-inq="creator">인플루언서 협업<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
       </div>
     </div>
 
@@ -339,10 +415,10 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;display:flex;justify
       <div class="shell r2 rv d2"><div class="core"><img src="assets/reel5.jpg" alt=""><div class="meta"><div class="views">236.8만</div><small>조회수 · 릴스</small></div></div></div>
       <div class="shell r3 rv d3"><div class="core"><img src="assets/reel3.jpg" alt=""><div class="meta"><div class="views">368.6만</div><small>조회수 · 릴스</small></div></div></div>
       <div class="shell r1 rv d1" id="reel"><div class="core"><div class="prog"><i></i></div><img src="assets/reel1.jpg" alt="뷰티 디바이스 릴스"><span class="play"><i></i>REELS</span><div class="meta"><div class="views" id="views">567.6만</div><small>조회수 · 뷰티 디바이스 릴스</small></div></div></div>
-      <div class="chip c1 rv d4"><div class="in"><span class="arrow"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span><div><div class="k">View → Purchase</div><div class="n">구매 페이지로</div></div></div></div>
+      <a class="chip c1 rv d4" href="https://jinsol72222.cafe24.com/" target="_blank" rel="noopener" aria-label="스타일대디 자체 플랫폼 (새 창)"><div class="in"><span class="arrow"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span><div><div class="k">View → Purchase</div><div class="n">자체 플랫폼</div></div></div></a>
       <div class="chip c2 rv d4" id="crewChip"><div class="in">
-        <div class="k">함께하는 셀럽 · 인플루언서</div>
-        <div class="crew"><div class="faces" id="crewFaces"></div><div class="n"><span id="crewN">24</span><small>명</small></div></div>
+        <div class="k">함께해 온 셀럽 · 인플루언서</div>
+        <div class="crew"><div class="faces" id="crewFaces"></div><div class="n"><span id="crewN">1,500</span><small>+</small></div></div>
         <div class="crew-now"><span class="dot"></span><span id="crewName">GD × SOMOS</span></div>
       </div></div>
     </div>
@@ -406,7 +482,7 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;display:flex;justify
       <div class="stat rv"><div class="n">2008<sup>~</sup></div><p>뉴미디어 채널 운영 시작</p></div>
       <div class="stat rv d1"><div class="n">800<sup>만+</sup></div><p>최현석×로네펠트 2개월 콘텐츠 조회</p></div>
       <div class="stat rv d2"><div class="n">1,500<sup>명+</sup></div><p>성수 팝업 하루 방문객</p></div>
-      <div class="stat rv d3"><div class="n">24<sup>명</sup></div><p>파트너 셀럽 · 인플루언서</p></div>
+      <div class="stat rv d3"><div class="n">1,500<sup>+</sup></div><p>파트너 셀럽 · 인플루언서</p></div>
     </div>
   </div>
 </section>
@@ -414,9 +490,10 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;display:flex;justify
 <section class="s" id="partners" style="padding-top:40px">
   <div class="wrap">
     <div class="sh">
-      <div><span class="eyebrow rv"><b></b>Partner Celeb &amp; Influencer</span><h2 class="rv d1">아티스트부터 셰프, 크리에이터까지.<br>24명의 파트너와 함께합니다.</h2></div>
+      <div><span class="eyebrow rv"><b></b>Partner Celeb &amp; Influencer</span><h2 class="rv d1">아티스트부터 셰프, 크리에이터까지.<br>1,500명 이상의 파트너와 함께해 왔습니다.</h2></div>
       <div class="plegend rv d2"><i></i><span class="mouse">사진에 마우스를 올리면 협업 브랜드가 보여요</span><span class="touch">라임 배지는 스타일대디와 협업한 브랜드예요</span></div>
     </div>
+    <p class="ptitle rv"><i></i>대표 파트너</p>
     <div class="pgrid" id="pgrid"></div>
   </div>
 </section>
@@ -427,19 +504,64 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;display:flex;justify
       <span class="eyebrow"><b></b>Contact</span>
       <h2>다음 품절 사례,<br>함께 만들어 볼까요?</h2>
       <div class="split">
-        <a class="door" href="#"><div><small>FOR BRANDS</small><h4>브랜드 입점 문의</h4></div><span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
-        <a class="door" href="#"><div><small>FOR CREATORS</small><h4>인플루언서 협업 문의</h4></div><span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <button type="button" class="door" data-inq="brand"><div><small>FOR BRANDS</small><h4>브랜드 입점 문의</h4></div><span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button>
+        <button type="button" class="door" data-inq="creator"><div><small>FOR CREATORS</small><h4>인플루언서 협업 문의</h4></div><span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button>
       </div>
     </div></div>
     <footer><span>© STYLE DADDY Inc.</span><span>contact@style-daddy.com · 서울 마포구 동막로3길 45</span></footer>
   </div>
 </section>
 
+
+<dialog class="inq" id="inq" aria-labelledby="inqTitle">
+  <div class="sheet"><div class="core2">
+    <header><div class="tabs" role="tablist" id="inqTitle" aria-label="문의 종류"><button type="button" role="tab" data-tab="brand" aria-selected="true">브랜드 입점 문의</button><button type="button" role="tab" data-tab="creator" aria-selected="false">인플루언서 협업 문의</button></div><button type="button" class="x" aria-label="닫기" data-close>×</button></header>
+    <form class="pane" data-type="brand" novalidate>
+        <input type="hidden" name="type" value="brand"><input type="hidden" name="lang" value="ko">
+        <h3>브랜드 입점 문의</h3><p class="lead2">남겨 주신 내용을 확인한 뒤 담당자가 연락드립니다. <em style="font-style:normal;color:var(--lime)">*</em> 표시는 필수 항목입니다.</p>
+        <div class="grid">
+          <label class="f"><span class="lb">회사·브랜드명<em>*</em></span><input type="text" name="company" required placeholder="예) 스타일대디"></label>
+          <label class="f"><span class="lb">담당자 이름<em>*</em></span><input type="text" name="name" required placeholder="홍길동"></label>
+          <label class="f"><span class="lb">연락처<em>*</em></span><input type="tel" name="phone" required placeholder="010-0000-0000" autocomplete="tel"></label>
+          <label class="f"><span class="lb">이메일<em>*</em></span><input type="email" name="email" required placeholder="name@company.com" autocomplete="email"></label>
+          <fieldset class="fs full"><legend>상품 카테고리<em>*</em></legend><div class="chips"><label><input type="radio" name="category" value="뷰티" required><span>뷰티</span></label><label><input type="radio" name="category" value="패션"><span>패션</span></label><label><input type="radio" name="category" value="식품"><span>식품</span></label><label><input type="radio" name="category" value="리빙"><span>리빙</span></label><label><input type="radio" name="category" value="기타"><span>기타</span></label></div></fieldset>
+          <label class="f full"><span class="lb">브랜드 홈페이지·인스타그램 주소<small>선택</small></span><input type="text" name="site" placeholder="https:// 또는 @인스타그램"></label>
+          <fieldset class="fs full"><legend>희망 진행 방식<small>선택 · 여러 개 가능</small></legend><div class="chips"><label><input type="checkbox" name="ways" value="공동구매"><span>공동구매</span></label><label><input type="checkbox" name="ways" value="자사몰 입점"><span>자사몰 입점</span></label><label><input type="checkbox" name="ways" value="콜라보 상품 제작"><span>콜라보 상품 제작</span></label><label><input type="checkbox" name="ways" value="상담 후 결정"><span>상담 후 결정</span></label></div></fieldset>
+          <label class="f full"><span class="lb">예상 일정·예산<small>선택</small></span><input type="text" name="plan" placeholder="예) 3월 론칭, 월 1,000만 원 내외"></label>
+          <label class="f full"><span class="lb">문의 내용<em>*</em></span><textarea name="message" required placeholder="상품 소개, 원하시는 진행 방향 등을 자유롭게 적어 주세요."></textarea></label>
+          <label class="f full"><span class="lb">소개서 파일 첨부<small>선택 · PDF·PPT·이미지, 10MB 이하</small></span><span class="file"><input type="file" name="file" accept=".pdf,.ppt,.pptx,.key,.doc,.docx,.hwp,.jpg,.jpeg,.png,.zip"></span></label>
+        </div>
+        <div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+        <label class="agree"><input type="checkbox" name="agree" value="yes" required><span>(필수) 문의 응대를 위해 입력한 정보를 수집·이용하는 데 동의합니다. 수집한 정보는 문의 처리 후 1년 동안 보관한 뒤 파기합니다.</span></label>
+        <div class="foot"><p class="msg" role="status"></p><button class="btn btn-p" type="submit">문의 보내기<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button></div>
+      </form>
+    <form class="pane" data-type="creator" novalidate hidden>
+        <input type="hidden" name="type" value="creator"><input type="hidden" name="lang" value="ko">
+        <h3>인플루언서 협업 문의</h3><p class="lead2">채널을 확인한 뒤 담당자가 연락드립니다. <em style="font-style:normal;color:var(--lime)">*</em> 표시는 필수 항목입니다.</p>
+        <div class="grid">
+          <label class="f"><span class="lb">활동명<em>*</em></span><input type="text" name="handle" required placeholder="채널에서 쓰는 이름"></label>
+          <label class="f"><span class="lb">이름<em>*</em></span><input type="text" name="name" required placeholder="홍길동"></label>
+          <label class="f full"><span class="lb">연락처<em>*</em></span><input type="tel" name="phone" required placeholder="010-0000-0000" autocomplete="tel"></label>
+          <label class="f full"><span class="lb">대표 채널 주소<em>*</em></span><input type="text" name="channel" required placeholder="인스타그램, 유튜브, 틱톡 등 채널 주소"></label>
+          <label class="f"><span class="lb">팔로워 수<small>선택</small></span><input type="text" name="followers" placeholder="예) 12만"></label>
+          <div></div>
+          <fieldset class="fs full"><legend>주요 분야<small>선택 · 여러 개 가능</small></legend><div class="chips"><label><input type="checkbox" name="fields" value="패션"><span>패션</span></label><label><input type="checkbox" name="fields" value="뷰티"><span>뷰티</span></label><label><input type="checkbox" name="fields" value="요리"><span>요리</span></label><label><input type="checkbox" name="fields" value="육아"><span>육아</span></label><label><input type="checkbox" name="fields" value="라이프스타일"><span>라이프스타일</span></label><label><input type="checkbox" name="fields" value="기타"><span>기타</span></label></div></fieldset>
+          <fieldset class="fs full"><legend>관심 있는 협업<small>선택 · 여러 개 가능</small></legend><div class="chips"><label><input type="checkbox" name="interests" value="공동구매"><span>공동구매</span></label><label><input type="checkbox" name="interests" value="자체 브랜드 제작"><span>자체 브랜드 제작</span></label><label><input type="checkbox" name="interests" value="광고"><span>광고</span></label><label><input type="checkbox" name="interests" value="기타"><span>기타</span></label></div></fieldset>
+          <label class="f full"><span class="lb">하고 싶은 말<em>*</em></span><textarea name="message" required placeholder="채널 소개, 함께하고 싶은 방향 등을 자유롭게 적어 주세요."></textarea></label>
+        </div>
+        <div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+        <label class="agree"><input type="checkbox" name="agree" value="yes" required><span>(필수) 문의 응대를 위해 입력한 정보를 수집·이용하는 데 동의합니다. 수집한 정보는 문의 처리 후 1년 동안 보관한 뒤 파기합니다.</span></label>
+        <div class="foot"><p class="msg" role="status"></p><button class="btn btn-p" type="submit">문의 보내기<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button></div>
+      </form>
+    <div class="done" hidden><b>✓</b><h3>문의가 접수됐어요</h3><p>contact@style-daddy.com으로 전달됐습니다.<br>확인 후 담당자가 연락드릴게요.</p><div style="margin-top:22px"><button type="button" class="btn btn-g" data-close>닫기<span class="ic"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button></div></div>
+  </div></div>
+</dialog>
+
 <script>
-/* partners (회사소개서 기준 24명, 협업 브랜드는 소개서 사례에 있는 경우만 표기) */
+/* 대표 파트너 24명 (회사소개서 기준, 최시훈·옥순 협업 브랜드는 고객 요청으로 반영). 협업 브랜드가 있는 경우만 배지 */
 const P=[['GD','아티스트','SOMOS'],['추성훈','격투기선수 · 방송인','아키'],['야노시호','모델'],['윤남노 셰프','셰프','복담주'],['안성재 셰프','셰프','하이볼'],['최현석 셰프','셰프','로네펠트'],['권은비','아티스트','스파알'],['박나래','코미디언 · 방송인','하피볼'],
-['ITZY 채령','아티스트','웰247'],['임보라','모델 · 크리에이터','퍼플리쉬'],['구현호','피트니스 크리에이터','바디나인'],['엘쌤','헤어디자이너','어헤즈'],['연스커플','커플 크리에이터','커플파자마'],['아옳이','크리에이터'],['고말숙','크리에이터'],['나는솔로 16기 옥순','인플루언서'],
-['나는솔로 22기 옥순','인플루언서'],['조현영','레인보우 · 조현영TV'],['세리','달샤벳 · 세리데이'],['최겨울','스타일가이드 최겨울'],['쩡대','쩡대로운패션생활'],['엘린','크레용팝 · 하이엘린'],['최진헌','헌이의일상'],['이정환','코그티비']];
+['ITZY 채령','아티스트','웰247'],['임보라','모델 · 크리에이터','퍼플리쉬'],['구현호','피트니스 크리에이터','바디나인'],['엘쌤','헤어디자이너','어헤즈'],['연스커플','커플 크리에이터','커플파자마'],['아옳이','크리에이터'],['고말숙','크리에이터'],['나는솔로 16기 옥순','인플루언서','뷰티밤'],
+['나는솔로 22기 옥순','인플루언서','샤크'],['조현영','레인보우 · 조현영TV'],['세리','달샤벳 · 세리데이'],['최시훈','솔로지옥 · 인플루언서'],['쩡대','쩡대로운패션생활'],['엘린','크레용팝 · 하이엘린'],['최진헌','헌이의일상'],['이정환','코그티비']];
 document.getElementById('pgrid').innerHTML=P.map((p,i)=>`<div class="pt rv d${i%4}${p[2]?' has':''}"><div class="ring"><div class="face"><img src="assets/p/${String(i+1).padStart(2,'0')}.jpg" alt="${p[0]}" loading="lazy"></div>${p[2]?`<span class="collab">× ${p[2]}</span>`:''}</div><b>${p[0]}</b><small>${p[1]}</small></div>`).join('');
 
 const STATIC=location.search.includes('static');
@@ -489,6 +611,40 @@ if(STATIC){document.documentElement.classList.add('static');document.querySelect
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* 문의 폼: 브랜드 입점 / 인플루언서 협업. /api/inquiry(worker/sd-inquiry.js)가 contact@style-daddy.com으로 보낸다 */
+(function(){
+  const dlg=document.getElementById('inq'); if(!dlg) return;
+  const panes=dlg.querySelectorAll('form.pane'),tabs=dlg.querySelectorAll('[data-tab]'),done=dlg.querySelector('.done'),TO='contact@style-daddy.com';
+  const show=t=>{tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t));panes.forEach(p=>p.hidden=p.dataset.type!==t);done.hidden=true};
+  const open=t=>{show(t);dlg.showModal();document.documentElement.style.overflow='hidden';setTimeout(()=>dlg.querySelector('form.pane:not([hidden]) input:not([type=hidden])')?.focus(),60)};
+  document.querySelectorAll('[data-inq]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.inq)}));
+  tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.tab)));
+  dlg.addEventListener('close',()=>{document.documentElement.style.overflow=''});
+  dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('[data-close]'))dlg.close()});
+  const LABEL={company:'회사·브랜드명',name:'이름',phone:'연락처',email:'이메일',category:'상품 카테고리',message:'내용',handle:'활동명',channel:'대표 채널 주소',agree:'개인정보 수집·이용 동의'};
+  panes.forEach(form=>form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const msg=form.querySelector('.msg'),btn=form.querySelector('button[type=submit]');
+    msg.className='msg';msg.textContent='';
+    const bad=[...form.querySelectorAll('[required]')].find(el=>el.type==='radio'?!form.querySelector(`[name="${el.name}"]:checked`):el.type==='checkbox'?!el.checked:!el.value.trim()||!el.checkValidity());
+    if(bad){msg.className='msg err';msg.textContent=`${LABEL[bad.name]||'필수 항목'}을(를) 확인해 주세요.`;(bad.type==='radio'?bad:bad).focus();return}
+    const file=form.querySelector('input[type=file]')?.files[0];
+    if(file&&file.size>10*1024*1024){msg.className='msg err';msg.textContent='첨부 파일은 10MB 이하로 올려 주세요.';return}
+    btn.disabled=true;msg.textContent='보내는 중…';
+    try{
+      const r=await fetch('/api/inquiry',{method:'POST',body:new FormData(form)});
+      if(!r.ok) throw new Error((await r.json().catch(()=>({}))).error||r.status);
+      form.reset();panes.forEach(p=>p.hidden=true);done.hidden=false;
+    }catch(err){
+      const fd=new FormData(form),lines=[];
+      for(const [k,v] of fd) if(typeof v==='string'&&v&&!['type','website','agree'].includes(k)) lines.push(`${LABEL[k]||k}: ${v}`);
+      const title=form.querySelector('h3').textContent;
+      const href=`mailto:${TO}?subject=${encodeURIComponent('['+title+'] 홈페이지 문의')}&body=${encodeURIComponent(lines.join('\n'))}`;
+      msg.className='msg err';msg.innerHTML=`지금은 전송하지 못했어요. <a href="${href}">${TO}</a>로 메일을 보내 주세요${file?' (첨부 파일은 메일에 직접 붙여 주세요)':''}.`;
+    }finally{btn.disabled=false}
+  }));
+})();
 </script>
 </body>
 </html>

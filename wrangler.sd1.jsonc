@@ -1,0 +1,21 @@
+// Cloudflare Workers 배포 설정 — 스타일대디 홈페이지 시안 2 (sd1.demion.co)
+// sd.demion.co(sites/styledaddy-concept)에 회사소개서 FULL의 Marketing 섹션을 더한 비교용 시안.
+// POST /api/inquiry → worker/sd-inquiry.js가 문의를 contact@style-daddy.com으로 보낸다.
+// 배포 명령: npx wrangler deploy -c wrangler.sd1.jsonc  (git과 연결되지 않은 수동 배포)
+// 시안 단계라 index.html에 noindex 지정.
+{
+  "name": "sd1-web",
+  "main": "worker/sd-inquiry.js",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./sites/styledaddy-sd1"
+  },
+  "vars": { "INQUIRY_TO": "contact@style-daddy.com" },
+  // 받는 주소는 Cloudflare Email Routing에서 인증된 주소여야 보내진다 (인증 전에는 폼이 메일 주소 안내로 대신한다)
+  "send_email": [
+    { "name": "INQUIRY_MAIL", "destination_address": "contact@style-daddy.com" }
+  ],
+  "routes": [
+    { "pattern": "sd1.demion.co", "custom_domain": true }
+  ]
+}
