@@ -43,7 +43,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opa
   padding:6px 6px 6px 22px;border-radius:999px;background:rgba(18,16,30,.62);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
   border:1px solid rgba(255,255,255,.09);box-shadow:0 20px 60px -20px rgba(0,0,0,.6)}
 .logo{font-family:"Clash Display";font-weight:600;font-size:15px;letter-spacing:.06em;margin-right:22px;display:flex;align-items:center;gap:8px;white-space:nowrap}
-.logo i{width:8px;height:8px;border-radius:2px;background:var(--violet);transform:rotate(45deg)}
+.logo img{width:auto;height:20px;object-fit:contain}
 .nav a.l{font-size:13px;color:var(--mute);padding:9px 14px;border-radius:999px;transition:color .5s var(--ease),background .5s var(--ease)}
 .nav a.l:hover{color:var(--ink);background:rgba(255,255,255,.06)}
 .burger{display:none}
@@ -106,6 +106,7 @@ a.chip.c1:hover{background:rgba(255,255,255,.12)}
 .chip.c2{left:-10px;bottom:46px}
 .chip .k{font-size:11px;color:var(--mute)}
 .chip .n{font-family:"Clash Display";font-size:22px;font-weight:600}
+.chip .n .brand{width:auto;height:24px;margin-top:4px;object-fit:contain}
 .chip .sold{background:var(--lime);color:#0B0A14;font-weight:700;font-size:11px;letter-spacing:.12em;padding:6px 10px;border-radius:99px}
 .chip .arrow{width:34px;height:34px;border-radius:99px;background:var(--violet);display:grid;place-items:center}
 
@@ -406,6 +407,8 @@ button.door{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
   .chip.c1{top:0;right:0}
   .chip.c1 .in{padding:10px 14px;gap:10px}
   .chip.c1 .n{font-size:17px}
+  .chip.c1 .n .brand{height:18px}
+  .logo img{height:16px}
   .chip.c2{bottom:-4px;left:0;right:0;margin:0 auto;width:max-content}
   .chip.c2 .in{min-width:250px}
   .step h3{margin-top:36px}
@@ -429,7 +432,7 @@ button.door{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
 <body>
 
 <nav class="nav">
-  <a class="logo" href="#"><i></i>STYLE DADDY</a>
+  <a class="logo" href="#" aria-label="STYLE DADDY home"><img src="../assets/logo-w.svg" alt="STYLE DADDY" width="397" height="71"></a>
   <a class="l" href="#marketing">Marketing</a>
   <a class="l" href="#business">Commerce</a>
   <a class="l" href="#process">Process</a>
@@ -457,7 +460,7 @@ button.door{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
       <div class="shell r2 rv d2"><div class="core"><img src="../assets/reel5.jpg" alt=""><div class="meta"><div class="views">2.37M</div><small>Views · Reels</small></div></div></div>
       <div class="shell r3 rv d3"><div class="core"><img src="../assets/reel3.jpg" alt=""><div class="meta"><div class="views">3.69M</div><small>Views · Reels</small></div></div></div>
       <div class="shell r1 rv d1" id="reel"><div class="core"><div class="prog"><i></i></div><img src="../assets/reel1.jpg" alt="Beauty device Reels"><span class="play"><i></i>REELS</span><div class="meta"><div class="views" id="views">5.68M</div><small>Views · Beauty device Reels</small></div></div></div>
-      <a class="chip c1 rv d4" href="https://jinsol72222.cafe24.com/" target="_blank" rel="noopener" aria-label="STYLE DADDY online store (opens in a new tab)"><div class="in"><span class="arrow"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span><div><div class="k">View → Purchase</div><div class="n">Our Store</div></div></div></a>
+      <a class="chip c1 rv d4" href="https://jinsol72222.cafe24.com/" target="_blank" rel="noopener" aria-label="STYLE DADDY online store (opens in a new tab)"><div class="in"><span class="arrow"><svg class="ar" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span><div><div class="k">View → Purchase</div><div class="n"><img class="brand" src="../assets/logo-w.svg" alt="STYLE DADDY" width="397" height="71"></div></div></div></a>
       <div class="chip c2 rv d4" id="crewChip"><div class="in">
         <div class="k">Celebs & influencers we’ve worked with</div>
         <div class="crew"><div class="faces" id="crewFaces"></div><div class="n"><span id="crewN">1,500</span><small>+</small></div></div>
@@ -506,9 +509,9 @@ button.door{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
     </div>
     <div class="flow">
       <div class="link"></div>
-      <article class="step rv"><div class="in"><span class="no">01 — REELS</span><h3>Reels media commerce</h3><p>We study an influencer’s existing content and follower response to plan products and Reels concepts that fit the channel, so sales happen within their usual content.</p><div class="tags"><span>Channel analysis</span><span>Reels planning</span><span>Purchase path</span></div></div></article>
+      <article class="step hl rv"><div class="in"><span class="no">01 — REELS</span><h3>Reels media commerce</h3><p>We study an influencer’s existing content and follower response to plan products and Reels concepts that fit the channel, so sales happen within their usual content.</p><div class="tags"><span>Channel analysis</span><span>Reels planning</span><span>Purchase path</span></div></div></article>
       <article class="step rv d1"><div class="in"><span class="no">02 — GROUP BUY</span><h3>Group buys & promotions</h3><p>We match products with influencers, set the offer, schedule and content direction together, and run group buys and promotions.</p><div class="tags"><span>Product matching</span><span>Offer setup</span><span>Operations & settlement</span></div></div></article>
-      <article class="step hl rv d2"><div class="in"><span class="no">03 — CO-BRAND</span><h3>Co-brand launches</h3><p>Based on customer response seen in sales, we plan product concepts, packaging and pricing with celebs and influencers, then launch and sell together.</p><div class="tags"><span>Product planning</span><span>Packaging</span><span>Launch & sales</span></div></div></article>
+      <article class="step rv d2"><div class="in"><span class="no">03 — CO-BRAND</span><h3>Co-brand launches</h3><p>Based on customer response seen in sales, we plan product concepts, packaging and pricing with celebs and influencers, then launch and sell together.</p><div class="tags"><span>Product planning</span><span>Packaging</span><span>Launch & sales</span></div></div></article>
     </div>
   </div>
 </section>
