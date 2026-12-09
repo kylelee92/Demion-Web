@@ -17,6 +17,7 @@ T = [
 
   # ---------- nav ----------
   ['>문의하기<', '>Contact<', '>お問い合わせ<', '>联系我们<'],
+  ['aria-label="STYLE DADDY 홈"', 'aria-label="STYLE DADDY home"', 'aria-label="STYLE DADDY ホーム"', 'aria-label="STYLE DADDY 首页"'],
   ['aria-label="메뉴"', 'aria-label="Menu"', 'aria-label="メニュー"', 'aria-label="菜单"'],
 
   # ---------- hero ----------
