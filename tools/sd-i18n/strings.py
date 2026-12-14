@@ -220,6 +220,7 @@ T = [
   ['인스타그램, 유튜브, 틱톡 등 채널 주소', 'Instagram, YouTube, TikTok, etc.', 'Instagram・YouTube・TikTokなどのURL', 'Instagram、YouTube、TikTok 等频道链接'],
   ['예) 12만', 'e.g. 120K', '例）12万', '例：12 万'],
   ['채널 소개, 함께하고 싶은 방향 등을 자유롭게 적어 주세요.', 'Tell us about your channel and what you’d like to do together.', 'チャンネルのご紹介や一緒にやってみたいことなどを自由にご記入ください。', '请随意填写频道介绍、希望的合作方向等。'],
+  ['개인정보처리방침', 'Privacy Policy', 'プライバシーポリシー', '隐私政策'],
   ['(필수) 문의 응대를 위해 입력한 정보를 수집·이용하는 데 동의합니다. 수집한 정보는 문의 처리 후 1년 동안 보관한 뒤 파기합니다.',
    '(Required) I agree to the collection and use of this information to respond to my inquiry. It is kept for one year after the inquiry is handled, then deleted.',
    '（必須）お問い合わせ対応のため、入力した情報の収集・利用に同意します。収集した情報はお問い合わせ対応後1年間保管し、その後破棄します。',

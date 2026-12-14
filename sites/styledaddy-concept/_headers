@@ -1,0 +1,6 @@
+# 미리보기 주소(sd.demion.co, workers.dev)는 검색에 노출하지 않는다. 실제 도메인은 노출.
+https://sd.demion.co/*
+  X-Robots-Tag: noindex, nofollow
+
+https://:sub.workers.dev/*
+  X-Robots-Tag: noindex, nofollow
