@@ -3,8 +3,8 @@
 한국어 index.html이 원본이다. 고칠 때는 한국어 페이지와 strings.py를 고친 뒤 이 파일을 다시 돌린다.
     python tools/sd-i18n/build.py
 만들어지는 파일 (직접 고치지 않는다):
-    sites/styledaddy-concept/{en,ja,zh}/index.html   → sd.demion.co/en/ …
-    sites/styledaddy-sd1/{en,ja,zh}/index.html       → sd1.demion.co/en/ …
+    sites/styledaddy-concept/{en,ja,zh}/index.html   → style-daddy.com/en/ …
+    sites/styledaddy-sd1/{en,ja,zh}/index.html       → style-d.co.kr/en/ …
 한국어 원본에는 언어 버튼과 hreflang이 없으면 넣어 준다.
 번역되지 않은 한글이 남으면 그 줄을 알려 주고 실패한다 (주석은 빼고 본다).
 """
@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from strings import T
 
-SITES = {'styledaddy-concept': 'sd.demion.co', 'styledaddy-sd1': 'sd1.demion.co'}
+SITES = {'styledaddy-concept': 'style-daddy.com', 'styledaddy-sd1': 'style-d.co.kr'}
 LANGS = ['en', 'ja', 'zh']
 COL = {'en': 1, 'ja': 2, 'zh': 3}
 HTML_LANG = {'ko': 'ko', 'en': 'en', 'ja': 'ja', 'zh': 'zh-Hans'}
@@ -87,6 +87,7 @@ def translate(src, lang, host):
 
   s = s.replace('<html lang="ko">', f'<html lang="{HTML_LANG[lang]}">', 1)
   s = s.replace(f'<meta property="og:url" content="https://{host}/">', f'<meta property="og:url" content="https://{host}{PATH[lang]}">', 1)
+  s = s.replace(f'<link rel="canonical" href="https://{host}/">', f'<link rel="canonical" href="https://{host}{PATH[lang]}">', 1)
   s = s.replace('name="lang" value="ko"', f'name="lang" value="{lang}"')
   s = s.replace('@@LANGS@@', switch(lang), 1)
 
